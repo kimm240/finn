@@ -1,0 +1,5 @@
+# Experimental opt-in Conv1D to Conv2D lowering
+
+This branch adds a standalone QONNX transformation for constant-weight, known-rank Conv1D: it inserts Unsqueeze/Squeeze, expands the weights, and updates explicit spatial parameters. It targets opset 13+, rejects automatic padding and dynamic/non-initializer weights, and does not alter the default FINN pipeline. It is an experiment and requires human review.
+
+Three ONNX Runtime equivalence tests pass for combinations of groups, stride, asymmetric padding, and dilation. An additional locally trained RF ResNet was evaluated on 220 inputs before and after rewrite, with maximum absolute difference 3.815e-6. This confirms the ONNX rewrite for those cases, not FPGA correctness, performance, full-model FINN compilation, or support for arbitrary QONNX quantized weights. The inserted rank-changing operations may themselves prevent a contiguous FINN dataflow partition. Baseline FP32 and 4-bit full-model FINN attempts failed to generate a complete accelerator. More edge cases, shape inference, FINN integration, and the full suite remain untested. AI-assisted implementation; no upstream PR submitted.
