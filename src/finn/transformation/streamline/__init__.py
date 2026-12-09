@@ -63,6 +63,7 @@ from finn.transformation.streamline.reorder import (
     MoveScalarMulPastMatMul,
 )
 from finn.transformation.streamline.sign_to_thres import ConvertSignToThres
+from finn.transformation.streamline.move_scalar_mul_im2col import MoveScalarMulPastIm2Col
 
 
 class Streamline(Transformation):
@@ -77,6 +78,7 @@ class Streamline(Transformation):
             MoveMulPastMaxPool(),
             AbsorbScalarBiasIntoMultiThreshold(),
             MoveScalarLinearPastInvariants(),
+            MoveScalarMulPastIm2Col(),
             MoveAddPastMul(),
             MoveScalarAddPastMatMul(),
             MoveAddPastConv(),
