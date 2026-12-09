@@ -196,6 +196,19 @@ class SetFolding(Transformation):
                         # revert if we've gone above width threshold
                         node_inst.set_nodeattr("SIMD", prev_simd_val)
                         break
+                # HLS MVAU code generation requires MW / SIMD <= 1024.
+                # Its minimum can override the preferred weight-stream width.
+                if op_type == "MVAU_hls" and node_inst.get_nodeattr("SIMD") * 1024 < max_simd:
+                    min_legal = next(val for val in divisors(max_simd) if val * 1024 >= max_simd)
+                    if (
+                        node_inst.get_input_datatype(1).bitwidth() * min_legal
+                        > self.mvau_wwidth_max
+                    ):
+                        warnings.warn(
+                            f"{node.name}: minimum legal SIMD {min_legal} exceeds the "
+                            f"preferred weight stream width {self.mvau_wwidth_max}"
+                        )
+                    node_inst.set_nodeattr("SIMD", min_legal)
                 # increase PE until target met or reached max_pe
                 self.optimize_attribute_val(node_inst, max_pe, "PE")
             elif op_type in pe_ops:
