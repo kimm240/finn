@@ -1,0 +1,11 @@
+# Cortex-A9 RF CPU trial with MMU and L1 caches enabled
+
+The same full integer RF model and weights were executed on the attached xc7z020 Cortex-A9 with MMU, instruction cache and data cache enable bits set (SCTLR 0x08c5107d). The page table uses the AMD standalone Cortex-A9 section descriptor for cacheable DDR, while OCM inputs/outputs remain strongly ordered for JTAG. Stack, model code and weights are in DDR. These are custom experimental startup and mappings, not a validated production BSP.
+
+All 220 RF inputs / 2,420 integer outputs matched the same reference. The 220-sample median kernel count was 41,450,129 CPU cycles (nominal 63.769 ms at configured, not independently measured, 650 MHz). The earlier no-MMU/no-cache setup with OCM stack was 33,689,886 cycles (nominal 51.831 ms). The binary, stack location, MMU, and memory attributes differ, so this result does not establish the causal effect of caching. It is not an optimized CPU baseline. The result is slower despite enable bits; the reason remains unproven.
+
+An exploratory PMU event probe returned 2,375,093 data-cache accesses, zero data-cache misses and zero instruction-cache misses over five inputs. Because the two zero counters have not been independently validated, do not interpret them as proof of cache effectiveness. See xsdb5_profile.log. This profile uses a separate instrumented binary and is not the timed 220-input run.
+
+Each board batch is timed by timed_stage.py: batch 128 took 15.4225 s and batch 92 took 15.1703 s wall time, each including JTAG setup, device reset, prior bitstream programming, and a fixed 10-second watchdog wait. They are not per-inference latencies. CPU inference cycles exclude JTAG. The timing protocol distinguishes development, queue, tool, and inference durations. The FPGA RF design has not yet been run on hardware.
+
+The measured ELF SHA-256 is f9761d26dc33dd90dbc4911f995b179d2d8e16fe0764e54d53c30d468e1e3569; model source and weights hashes match the CPU baseline branch. Raw output binaries, checker reports, logs, startup, linker script, MMU code, and build script are provided. The interleaved 220-input fixture is retained in the remote experiment workspace but not included here. The cache invalidation routine is adapted from the AMD/Xilinx standalone BSP with MIT SPDX attribution.

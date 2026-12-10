@@ -29,6 +29,9 @@ dow -clear $elf
 dow -data $input 0x18000
 mwr 0x23000 0
 mwr 0x23004 $n
+mwr 0x23014 0
+mwr 0x23018 0
+mwr 0x2301c 0
 rwr cpsr 0x000001d3
 rwr pc $startaddr
 con
@@ -38,6 +41,7 @@ stop
 set magic [lindex [mrd -value 0x23000 1] 0]
 if {[expr {wide($magic)&0xffffffff}] != 0x5246444e} {error "runner failed or timed out: [mrd 0x23000 3]"}
 puts "RUNNER_CONTROL_REGISTERS [mrd -value 0x2300c 2]"
+puts "RUNNER_CACHE_EVENTS [mrd -value 0x23014 3]"
 mrd -bin -file $output 0x20000 [expr {$n * 15}]
 if {[file size $output] != $n * 60} {error "output size mismatch"}
 puts "BOARD_TRANSFER_OK $n"

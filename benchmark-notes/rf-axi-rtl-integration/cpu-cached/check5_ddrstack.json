@@ -1,0 +1,41 @@
+{
+  "offset": 0,
+  "samples": 5,
+  "compared_outputs": 55,
+  "mismatches": [],
+  "wrapper_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "cpu_phase_cycles_input_compute_output": [
+    [
+      28568,
+      41453584,
+      1763
+    ],
+    [
+      28621,
+      41446438,
+      1998
+    ],
+    [
+      28747,
+      41447149,
+      1746
+    ],
+    [
+      28739,
+      41445870,
+      1964
+    ],
+    [
+      28618,
+      41448060,
+      1753
+    ]
+  ],
+  "all_cpu_phase_counts_nonzero": true
+}
