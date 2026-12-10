@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "finn-bridge",
+  "stage": "signed-output-mock-xsim",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/rf/finn_axi_bridge_mock_v2_20261210",
+  "argv": [
+    "bash",
+    "run_mock_xsim.sh"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "completed",
+  "wrapper_pid": 484651,
+  "start_utc": "2026-12-10T07:08:15.211025+00:00",
+  "child_pid": 484657,
+  "child_start_utc": "2026-12-10T07:08:15.211586+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-10T07:08:21.440758+00:00",
+  "wall_seconds": 6.229694685,
+  "child_user_cpu_seconds": 6.40612,
+  "child_system_cpu_seconds": 0.760394
+}
