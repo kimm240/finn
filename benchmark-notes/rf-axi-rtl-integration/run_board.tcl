@@ -22,6 +22,7 @@ if {$sil == $PCW_SILICON_VER_1_0 || $sil == $PCW_SILICON_VER_2_0} {error "unsupp
 ps7_mio_init_data_3_0
 ps7_pll_init_data_3_0
 ps7_clock_init_data_3_0
+ps7_ddr_init_data_3_0
 ps7_peripherals_init_data_3_0
 ps7_post_config
 dow -clear $elf
@@ -36,6 +37,7 @@ after 10000
 stop
 set magic [lindex [mrd -value 0x23000 1] 0]
 if {[expr {wide($magic)&0xffffffff}] != 0x5246444e} {error "runner failed or timed out: [mrd 0x23000 3]"}
+puts "RUNNER_CONTROL_REGISTERS [mrd -value 0x2300c 2]"
 mrd -bin -file $output 0x20000 [expr {$n * 15}]
 if {[file size $output] != $n * 60} {error "output size mismatch"}
 puts "BOARD_TRANSFER_OK $n"

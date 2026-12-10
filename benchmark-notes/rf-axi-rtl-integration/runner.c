@@ -25,6 +25,11 @@ int main(void) {
     STATUS[0] = 0;
     if (!n || n > 128) { STATUS[0] = 0xbad00001; barrier(); return 1; }
     enable_cpu_cycles();
+    uint32_t sctlr, pmcr;
+    __asm__ volatile("mrc p15, 0, %0, c1, c0, 0" : "=r"(sctlr));
+    __asm__ volatile("mrc p15, 0, %0, c9, c12, 0" : "=r"(pmcr));
+    STATUS[3] = sctlr;
+    STATUS[4] = pmcr;
     for (unsigned k = 0; k < n; ++k) {
         uint32_t begin = cpu_cycles();
         for (unsigned i = 0; i < 256; ++i)
