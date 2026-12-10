@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/rf_integer8_rtl.sv" into library work
+INFO: [VRFC 10-311] analyzing module rf_integer8_rtl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/rf_axi.sv" into library work
+INFO: [VRFC 10-311] analyzing module rf_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/tb_axi.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_axi
