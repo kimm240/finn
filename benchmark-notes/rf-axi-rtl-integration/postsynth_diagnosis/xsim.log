@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Dec 10 15:17:41 2026
+# Process ID         : 329423
+# Current directory  : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis
+# Command line       : xsim -mode tcl -source {xsim.dir/rf_axi_post_tb/xsim_script.tcl}
+# Log file           : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis/xsim.log
+# Journal file       : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis/xsim.jou
+# Running On         : user-A300AM4-TI5
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5700G with Radeon Graphics
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 66771 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 68919 MB
+# Available Virtual  : 33273 MB
+#-----------------------------------------------------------
+source xsim.dir/rf_axi_post_tb/xsim_script.tcl
+# xsim {rf_axi_post_tb} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+sample=0 wrapper_cycles=198658
+Fatal: sample=0 output=0 got=157449 expected=5360
+Time: 2023570 ns  Iteration: 0  Process: /tb_axi/Initial44_15313  Scope: tb_axi  File: /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis/tb_post.sv Line: 62
+$finish called at time : 2023570 ns
+run: Time (s): cpu = 00:00:00.02 ; elapsed = 00:02:08 . Memory (MB): peak = 1316.363 ; gain = 0.000 ; free physical = 15823 ; free virtual = 31781
+exit
+INFO: xsimkernel Simulation Memory Usage: 313060 KB (Peak: 375016 KB), Simulation CPU Usage: 128710 ms
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 15:19:51 2026...

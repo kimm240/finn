@@ -1,0 +1,66 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Dec 10 15:21:48 2026
+# Process ID         : 330695
+# Current directory  : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis/trace_postsynth
+# Command line       : xsim -mode tcl -source {xsim.dir/early_snapshot/xsim_script.tcl}
+# Log file           : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis/trace_postsynth/xsim.log
+# Journal file       : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis/trace_postsynth/xsim.jou
+# Running On         : user-A300AM4-TI5
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5700G with Radeon Graphics
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 66771 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 68919 MB
+# Available Virtual  : 33339 MB
+#-----------------------------------------------------------
+source xsim.dir/early_snapshot/xsim_script.tcl
+# xsim {early_snapshot} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+EARLY state=1 acc=-21237
+EARLY state=1 acc=-21237
+EARLY state=1 acc=-19149
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=2 acc=3411
+EARLY state=1 acc=0
+EARLY state=1 acc=-3264
+EARLY state=1 acc=-18206
+EARLY state=1 acc=-20681
+EARLY state=1 acc=-18137
+EARLY state=1 acc=2743
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=2 acc=5939
+EARLY state=1 acc=0
+EARLY state=1 acc=-15424
+EARLY state=1 acc=-17470
+EARLY state=1 acc=-35020
+EARLY state=1 acc=-9580
+EARLY state=1 acc=-6622
+EARLY state=2 acc=-4460
+EARLY state=2 acc=-4460
+EARLY_TRACE_DONE
+$finish called at time : 21240 ns : File "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/postsynth_diagnosis/tb_early_postsynth.sv" Line 56
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 15:21:51 2026...
