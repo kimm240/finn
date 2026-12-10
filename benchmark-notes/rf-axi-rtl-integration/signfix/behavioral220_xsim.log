@@ -1,0 +1,253 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Dec 10 15:30:23 2026
+# Process ID         : 333601
+# Current directory  : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/axi_regression_220
+# Command line       : xsim -mode tcl -source {xsim.dir/rf_axi_220_tb/xsim_script.tcl}
+# Log file           : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/axi_regression_220/xsim.log
+# Journal file       : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/axi_regression_220/xsim.jou
+# Running On         : user-A300AM4-TI5
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5700G with Radeon Graphics
+# CPU Frequency      : 3618.198 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 66771 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 68919 MB
+# Available Virtual  : 31188 MB
+#-----------------------------------------------------------
+source xsim.dir/rf_axi_220_tb/xsim_script.tcl
+# xsim {rf_axi_220_tb} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+sample=0 wrapper_cycles=198658
+sample=1 wrapper_cycles=198658
+sample=2 wrapper_cycles=198658
+sample=3 wrapper_cycles=198658
+sample=4 wrapper_cycles=198658
+sample=5 wrapper_cycles=198658
+sample=6 wrapper_cycles=198658
+sample=7 wrapper_cycles=198658
+sample=8 wrapper_cycles=198658
+sample=9 wrapper_cycles=198658
+sample=10 wrapper_cycles=198658
+sample=11 wrapper_cycles=198658
+sample=12 wrapper_cycles=198658
+sample=13 wrapper_cycles=198658
+sample=14 wrapper_cycles=198658
+sample=15 wrapper_cycles=198658
+sample=16 wrapper_cycles=198658
+sample=17 wrapper_cycles=198658
+sample=18 wrapper_cycles=198658
+sample=19 wrapper_cycles=198658
+sample=20 wrapper_cycles=198658
+sample=21 wrapper_cycles=198658
+sample=22 wrapper_cycles=198658
+sample=23 wrapper_cycles=198658
+sample=24 wrapper_cycles=198658
+sample=25 wrapper_cycles=198658
+sample=26 wrapper_cycles=198658
+sample=27 wrapper_cycles=198658
+sample=28 wrapper_cycles=198658
+sample=29 wrapper_cycles=198658
+sample=30 wrapper_cycles=198658
+sample=31 wrapper_cycles=198658
+sample=32 wrapper_cycles=198658
+sample=33 wrapper_cycles=198658
+sample=34 wrapper_cycles=198658
+sample=35 wrapper_cycles=198658
+sample=36 wrapper_cycles=198658
+sample=37 wrapper_cycles=198658
+sample=38 wrapper_cycles=198658
+sample=39 wrapper_cycles=198658
+sample=40 wrapper_cycles=198658
+sample=41 wrapper_cycles=198658
+sample=42 wrapper_cycles=198658
+sample=43 wrapper_cycles=198658
+sample=44 wrapper_cycles=198658
+sample=45 wrapper_cycles=198658
+sample=46 wrapper_cycles=198658
+sample=47 wrapper_cycles=198658
+sample=48 wrapper_cycles=198658
+sample=49 wrapper_cycles=198658
+sample=50 wrapper_cycles=198658
+sample=51 wrapper_cycles=198658
+sample=52 wrapper_cycles=198658
+sample=53 wrapper_cycles=198658
+sample=54 wrapper_cycles=198658
+sample=55 wrapper_cycles=198658
+sample=56 wrapper_cycles=198658
+sample=57 wrapper_cycles=198658
+sample=58 wrapper_cycles=198658
+sample=59 wrapper_cycles=198658
+sample=60 wrapper_cycles=198658
+sample=61 wrapper_cycles=198658
+sample=62 wrapper_cycles=198658
+sample=63 wrapper_cycles=198658
+sample=64 wrapper_cycles=198658
+sample=65 wrapper_cycles=198658
+sample=66 wrapper_cycles=198658
+sample=67 wrapper_cycles=198658
+sample=68 wrapper_cycles=198658
+sample=69 wrapper_cycles=198658
+sample=70 wrapper_cycles=198658
+sample=71 wrapper_cycles=198658
+sample=72 wrapper_cycles=198658
+sample=73 wrapper_cycles=198658
+sample=74 wrapper_cycles=198658
+sample=75 wrapper_cycles=198658
+sample=76 wrapper_cycles=198658
+sample=77 wrapper_cycles=198658
+sample=78 wrapper_cycles=198658
+sample=79 wrapper_cycles=198658
+sample=80 wrapper_cycles=198658
+sample=81 wrapper_cycles=198658
+sample=82 wrapper_cycles=198658
+sample=83 wrapper_cycles=198658
+sample=84 wrapper_cycles=198658
+sample=85 wrapper_cycles=198658
+sample=86 wrapper_cycles=198658
+sample=87 wrapper_cycles=198658
+sample=88 wrapper_cycles=198658
+sample=89 wrapper_cycles=198658
+sample=90 wrapper_cycles=198658
+sample=91 wrapper_cycles=198658
+sample=92 wrapper_cycles=198658
+sample=93 wrapper_cycles=198658
+sample=94 wrapper_cycles=198658
+sample=95 wrapper_cycles=198658
+sample=96 wrapper_cycles=198658
+sample=97 wrapper_cycles=198658
+sample=98 wrapper_cycles=198658
+sample=99 wrapper_cycles=198658
+sample=100 wrapper_cycles=198658
+sample=101 wrapper_cycles=198658
+sample=102 wrapper_cycles=198658
+sample=103 wrapper_cycles=198658
+sample=104 wrapper_cycles=198658
+sample=105 wrapper_cycles=198658
+sample=106 wrapper_cycles=198658
+sample=107 wrapper_cycles=198658
+sample=108 wrapper_cycles=198658
+sample=109 wrapper_cycles=198658
+sample=110 wrapper_cycles=198658
+sample=111 wrapper_cycles=198658
+sample=112 wrapper_cycles=198658
+sample=113 wrapper_cycles=198658
+sample=114 wrapper_cycles=198658
+sample=115 wrapper_cycles=198658
+sample=116 wrapper_cycles=198658
+sample=117 wrapper_cycles=198658
+sample=118 wrapper_cycles=198658
+sample=119 wrapper_cycles=198658
+sample=120 wrapper_cycles=198658
+sample=121 wrapper_cycles=198658
+sample=122 wrapper_cycles=198658
+sample=123 wrapper_cycles=198658
+sample=124 wrapper_cycles=198658
+sample=125 wrapper_cycles=198658
+sample=126 wrapper_cycles=198658
+sample=127 wrapper_cycles=198658
+sample=128 wrapper_cycles=198658
+sample=129 wrapper_cycles=198658
+sample=130 wrapper_cycles=198658
+sample=131 wrapper_cycles=198658
+sample=132 wrapper_cycles=198658
+sample=133 wrapper_cycles=198658
+sample=134 wrapper_cycles=198658
+sample=135 wrapper_cycles=198658
+sample=136 wrapper_cycles=198658
+sample=137 wrapper_cycles=198658
+sample=138 wrapper_cycles=198658
+sample=139 wrapper_cycles=198658
+sample=140 wrapper_cycles=198658
+sample=141 wrapper_cycles=198658
+sample=142 wrapper_cycles=198658
+sample=143 wrapper_cycles=198658
+sample=144 wrapper_cycles=198658
+sample=145 wrapper_cycles=198658
+sample=146 wrapper_cycles=198658
+sample=147 wrapper_cycles=198658
+sample=148 wrapper_cycles=198658
+sample=149 wrapper_cycles=198658
+sample=150 wrapper_cycles=198658
+sample=151 wrapper_cycles=198658
+sample=152 wrapper_cycles=198658
+sample=153 wrapper_cycles=198658
+sample=154 wrapper_cycles=198658
+sample=155 wrapper_cycles=198658
+sample=156 wrapper_cycles=198658
+sample=157 wrapper_cycles=198658
+sample=158 wrapper_cycles=198658
+sample=159 wrapper_cycles=198658
+sample=160 wrapper_cycles=198658
+sample=161 wrapper_cycles=198658
+sample=162 wrapper_cycles=198658
+sample=163 wrapper_cycles=198658
+sample=164 wrapper_cycles=198658
+sample=165 wrapper_cycles=198658
+sample=166 wrapper_cycles=198658
+sample=167 wrapper_cycles=198658
+sample=168 wrapper_cycles=198658
+sample=169 wrapper_cycles=198658
+sample=170 wrapper_cycles=198658
+sample=171 wrapper_cycles=198658
+sample=172 wrapper_cycles=198658
+sample=173 wrapper_cycles=198658
+sample=174 wrapper_cycles=198658
+sample=175 wrapper_cycles=198658
+sample=176 wrapper_cycles=198658
+sample=177 wrapper_cycles=198658
+sample=178 wrapper_cycles=198658
+sample=179 wrapper_cycles=198658
+sample=180 wrapper_cycles=198658
+sample=181 wrapper_cycles=198658
+sample=182 wrapper_cycles=198658
+sample=183 wrapper_cycles=198658
+sample=184 wrapper_cycles=198658
+sample=185 wrapper_cycles=198658
+sample=186 wrapper_cycles=198658
+sample=187 wrapper_cycles=198658
+sample=188 wrapper_cycles=198658
+sample=189 wrapper_cycles=198658
+sample=190 wrapper_cycles=198658
+sample=191 wrapper_cycles=198658
+sample=192 wrapper_cycles=198658
+sample=193 wrapper_cycles=198658
+sample=194 wrapper_cycles=198658
+sample=195 wrapper_cycles=198658
+sample=196 wrapper_cycles=198658
+sample=197 wrapper_cycles=198658
+sample=198 wrapper_cycles=198658
+sample=199 wrapper_cycles=198658
+sample=200 wrapper_cycles=198658
+sample=201 wrapper_cycles=198658
+sample=202 wrapper_cycles=198658
+sample=203 wrapper_cycles=198658
+sample=204 wrapper_cycles=198658
+sample=205 wrapper_cycles=198658
+sample=206 wrapper_cycles=198658
+sample=207 wrapper_cycles=198658
+sample=208 wrapper_cycles=198658
+sample=209 wrapper_cycles=198658
+sample=210 wrapper_cycles=198658
+sample=211 wrapper_cycles=198658
+sample=212 wrapper_cycles=198658
+sample=213 wrapper_cycles=198658
+sample=214 wrapper_cycles=198658
+sample=215 wrapper_cycles=198658
+sample=216 wrapper_cycles=198658
+sample=217 wrapper_cycles=198658
+sample=218 wrapper_cycles=198658
+sample=219 wrapper_cycles=198658
+TEST_PASS 220 inputs, 2420 outputs, split AXI writes, backpressure and errors
+$finish called at time : 445222970 ns : File "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/axi_regression_220/tb_axi.sv" Line 65
+run: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:17 . Memory (MB): peak = 1316.363 ; gain = 0.000 ; free physical = 13299 ; free virtual = 29344
+exit
+INFO: xsimkernel Simulation Memory Usage: 258252 KB (Peak: 319428 KB), Simulation CPU Usage: 18040 ms
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 15:30:43 2026...
