@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "rf-signfix",
+  "stage": "post-synthesis-xsim",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210",
+  "argv": [
+    "bash",
+    "signfix_post_synth.sh"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "completed",
+  "wrapper_pid": 331613,
+  "start_utc": "2026-12-10T06:25:11.063582+00:00",
+  "child_pid": 331614,
+  "child_start_utc": "2026-12-10T06:25:11.064109+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-10T06:27:59.067270+00:00",
+  "wall_seconds": 168.003651813,
+  "child_user_cpu_seconds": 172.95827,
+  "child_system_cpu_seconds": 1.215989
+}

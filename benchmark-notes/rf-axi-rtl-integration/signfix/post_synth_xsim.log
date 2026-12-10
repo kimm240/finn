@@ -1,0 +1,34 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Dec 10 15:25:23 2026
+# Process ID         : 331806
+# Current directory  : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/post_synth
+# Command line       : xsim -mode tcl -source {xsim.dir/signfix_post_tb/xsim_script.tcl}
+# Log file           : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/post_synth/xsim.log
+# Journal file       : /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/post_synth/xsim.jou
+# Running On         : user-A300AM4-TI5
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5700G with Radeon Graphics
+# CPU Frequency      : 3138.157 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 66771 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 68919 MB
+# Available Virtual  : 33378 MB
+#-----------------------------------------------------------
+source xsim.dir/signfix_post_tb/xsim_script.tcl
+# xsim {signfix_post_tb} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+sample=0 wrapper_cycles=198658
+TEST_PASS 1 inputs, 11 outputs, split AXI writes, backpressure and errors
+$finish called at time : 2024070 ns : File "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/post_synth/tb_post.sv" Line 65
+run: Time (s): cpu = 00:00:00.03 ; elapsed = 00:02:33 . Memory (MB): peak = 1316.363 ; gain = 0.000 ; free physical = 15751 ; free virtual = 31760
+exit
+INFO: xsimkernel Simulation Memory Usage: 312744 KB (Peak: 374700 KB), Simulation CPU Usage: 154030 ms
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 15:27:59 2026...

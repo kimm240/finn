@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "rf-signfix",
+  "stage": "early-post-synth",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210",
+  "argv": [
+    "bash",
+    "signfix_early.sh"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "completed",
+  "wrapper_pid": 332028,
+  "start_utc": "2026-12-10T06:26:33.781866+00:00",
+  "child_pid": 332029,
+  "child_start_utc": "2026-12-10T06:26:33.782484+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-10T06:26:50.407704+00:00",
+  "wall_seconds": 16.625794487,
+  "child_user_cpu_seconds": 22.450006,
+  "child_system_cpu_seconds": 1.259857
+}
