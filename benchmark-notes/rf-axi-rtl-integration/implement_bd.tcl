@@ -1,0 +1,17 @@
+set_param general.maxThreads 4
+open_project ./vivado/rf_board.xpr
+launch_runs synth_1 -jobs 4
+wait_on_run synth_1
+set synth_status [get_property STATUS [get_runs synth_1]]
+puts "SYNTH_STATUS $synth_status"
+if {![string match {*Complete*} $synth_status]} {error "SYNTH_FAILED: $synth_status"}
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set impl_status [get_property STATUS [get_runs impl_1]]
+puts "IMPL_STATUS $impl_status"
+if {![string match {*Complete*} $impl_status]} {error "IMPL_FAILED: $impl_status"}
+open_run impl_1
+report_timing_summary -file timing.rpt
+report_utilization -file utilization.rpt
+write_hw_platform -fixed -include_bit -force board.xsa
+puts "BOARD_IMPLEMENTATION_PASS"
