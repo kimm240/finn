@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "rf-signfix",
+  "stage": "behavioral-220",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210",
+  "argv": [
+    "bash",
+    "run_220.sh"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "completed",
+  "wrapper_pid": 333461,
+  "start_utc": "2026-12-10T06:30:19.467236+00:00",
+  "child_pid": 333462,
+  "child_start_utc": "2026-12-10T06:30:19.467830+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-10T06:30:43.167730+00:00",
+  "wall_seconds": 23.700452174,
+  "child_user_cpu_seconds": 23.919878,
+  "child_system_cpu_seconds": 0.796244
+}
