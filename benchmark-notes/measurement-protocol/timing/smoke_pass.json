@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "run_id": "smoke",
+  "stage": "pass",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/timing",
+  "argv": [
+    "python3",
+    "-c",
+    "print(42)"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "completed",
+  "wrapper_pid": 324538,
+  "start_utc": "2026-12-10T06:03:34.748364+00:00",
+  "child_pid": 324539,
+  "child_start_utc": "2026-12-10T06:03:34.748874+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-10T06:03:34.757911+00:00",
+  "wall_seconds": 0.009514444,
+  "child_user_cpu_seconds": 0.007336,
+  "child_system_cpu_seconds": 0.001834
+}

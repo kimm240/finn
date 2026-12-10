@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "run_id": "smoke",
+  "stage": "fail",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/timing",
+  "argv": [
+    "python3",
+    "-c",
+    "raise SystemExit(7)"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "failed",
+  "wrapper_pid": 324540,
+  "start_utc": "2026-12-10T06:03:34.788952+00:00",
+  "child_pid": 324541,
+  "child_start_utc": "2026-12-10T06:03:34.789483+00:00",
+  "exit_code": 7,
+  "end_utc": "2026-12-10T06:03:34.798542+00:00",
+  "wall_seconds": 0.009555954,
+  "child_user_cpu_seconds": 0.005109,
+  "child_system_cpu_seconds": 0.0040869999999999995
+}
