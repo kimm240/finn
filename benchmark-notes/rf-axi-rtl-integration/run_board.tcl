@@ -36,7 +36,7 @@ after 10000
 stop
 set magic [lindex [mrd -value 0x23000 1] 0]
 if {[expr {wide($magic)&0xffffffff}] != 0x5246444e} {error "runner failed or timed out: [mrd 0x23000 3]"}
-mrd -bin -file $output 0x20000 [expr {$n * 12}]
-if {[file size $output] != $n * 48} {error "output size mismatch"}
+mrd -bin -file $output 0x20000 [expr {$n * 15}]
+if {[file size $output] != $n * 60} {error "output size mismatch"}
 puts "BOARD_TRANSFER_OK $n"
 exit
