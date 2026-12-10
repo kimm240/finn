@@ -433,6 +433,21 @@ class MVAU(HWCustomOp):
         mem_width = Q * W * P
         mmode = self.get_nodeattr("mem_mode")
         mstyle = self.get_nodeattr("ram_style")
+        # The RTL AXI-MM weight fetcher instantiates two banks per PE when
+        # TH=1. Each bank holds SIMD*W-bit words at a power-of-two depth.
+        if (
+            mmode == "external_mem"
+            and self.onnx_node.op_type == "MVAU_rtl"
+            and self.get_nodeattr("TH") == 1
+        ):
+            depth = 1 << (int(omega) - 1).bit_length()
+            width = Q * W
+            # A bank may combine RAMB18 modes with different port widths.
+            modes = ((16384, 1), (8192, 2), (4096, 4), (2048, 9), (1024, 18), (512, 36))
+            costs = [0] + [float("inf")] * width
+            for bits in range(1, width + 1):
+                costs[bits] = min(costs[max(0, bits - w)] + math.ceil(depth / d) for d, w in modes)
+            return 2 * P * costs[width]
         if (
             (mmode == "internal_decoupled" and mstyle in ["distributed", "ultra"])
             or (mmode == "internal_embedded" and self.calc_wmem() <= 128)
