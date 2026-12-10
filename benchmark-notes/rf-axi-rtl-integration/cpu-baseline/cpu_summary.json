@@ -1,0 +1,39 @@
+{
+  "samples": 220,
+  "compared_outputs": 2420,
+  "mismatches": 0,
+  "configured_cpu_mhz": 650,
+  "clock_basis": "PS block design PCW_APU_PERIPHERAL_FREQMHZ, not independently measured",
+  "sctlr": "0x08c50078",
+  "pmcr": "0x41093001",
+  "mmu_enabled": false,
+  "data_cache_enabled": false,
+  "instruction_cache_enabled": false,
+  "pmu_cycle_counter_divide_by_64": false,
+  "scope": "bare-metal ARM input copy, full integer RF CPU kernel, output copy; excludes host JTAG",
+  "input_cycles": {
+    "min": 21839,
+    "median": 21906.5,
+    "p95_nearest_rank": 22119,
+    "max": 22129
+  },
+  "kernel_cycles": {
+    "min": 33682562,
+    "median": 33689886.0,
+    "p95_nearest_rank": 33693192,
+    "max": 33694818
+  },
+  "output_cycles": {
+    "min": 1037,
+    "median": 1040.0,
+    "p95_nearest_rank": 1245,
+    "max": 1256
+  },
+  "combined_cycles": {
+    "min": 33705706,
+    "median": 33712986.0,
+    "p95_nearest_rank": 33716159,
+    "max": 33717704
+  },
+  "nominal_kernel_median_ms": 51.830593846153846
+}
