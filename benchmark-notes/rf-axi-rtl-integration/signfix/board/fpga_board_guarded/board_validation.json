@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "enqueued_utc": "2026-12-10T06:29:15.425206+00:00",
+  "scope": "actual RF board outputs for 220 reference inputs in 128/92 batches; JTAG host wall times include fixed 10s waits",
+  "updated_utc": "2026-12-10T06:36:56.997311+00:00",
+  "wns_ns": 14.639,
+  "setup_endpoints": 24839,
+  "validated_utc": "2026-12-10T06:36:25.856647+00:00",
+  "started_utc": "2026-12-10T06:36:25.868036+00:00",
+  "batches": [
+    {
+      "offset": 0,
+      "count": 128,
+      "check": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/fpga_board_guarded/batch_0_128.check.json",
+      "timing": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/fpga_board_guarded/batch_0_128.timing.json",
+      "cpu_counter_nonzero": true
+    },
+    {
+      "offset": 128,
+      "count": 92,
+      "check": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/fpga_board_guarded/batch_128_92.check.json",
+      "timing": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_signfix_20261210/fpga_board_guarded/batch_128_92.timing.json",
+      "cpu_counter_nonzero": true
+    }
+  ],
+  "ended_utc": "2026-12-10T06:36:56.997303+00:00",
+  "matched_outputs": 2420
+}

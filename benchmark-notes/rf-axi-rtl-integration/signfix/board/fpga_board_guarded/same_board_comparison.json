@@ -1,0 +1,52 @@
+{
+  "scope": "same 220 RF inputs and integer outputs, CPU-only versus ARM/AXI/FPGA; excludes JTAG, preprocessing and postprocessing",
+  "samples": 220,
+  "matched_outputs_each": 2420,
+  "cpu_clock_mhz_configured": 650,
+  "fpga_clock_mhz_configured": 25,
+  "clock_caveat": "nominal design configuration, not independently measured",
+  "cpu_cache_caveat": "both runs report I-cache, D-cache and MMU disabled; not a typical optimized Linux baseline",
+  "pmu_caveat": "32-bit per-phase CPU cycle counter, not independently calibrated",
+  "cpu_total_cpu_cycles": {
+    "min": 33705706,
+    "median": 33712986.0,
+    "p95_nearest_rank": 33716159,
+    "max": 33717704
+  },
+  "fpga_total_cpu_cycles": {
+    "min": 5269240,
+    "median": 5269242.0,
+    "p95_nearest_rank": 5269242,
+    "max": 5269243
+  },
+  "cpu_kernel_cpu_cycles": {
+    "min": 33682562,
+    "median": 33689886.0,
+    "p95_nearest_rank": 33693192,
+    "max": 33694818
+  },
+  "fpga_compute_wrapper_cycles": {
+    "min": 198658,
+    "median": 198658.0,
+    "p95_nearest_rank": 198658,
+    "max": 198658
+  },
+  "cpu_total_nominal_ms": {
+    "min": 51.85493230769231,
+    "median": 51.86613230769231,
+    "p95_nearest_rank": 51.87101384615384,
+    "max": 51.87339076923077
+  },
+  "fpga_total_nominal_ms": {
+    "min": 8.106523076923077,
+    "median": 8.106526153846154,
+    "p95_nearest_rank": 8.106526153846154,
+    "max": 8.106527692307692
+  },
+  "fpga_compute_nominal_ms": {
+    "min": 7.94632,
+    "median": 7.94632,
+    "p95_nearest_rank": 7.94632,
+    "max": 7.94632
+  }
+}
