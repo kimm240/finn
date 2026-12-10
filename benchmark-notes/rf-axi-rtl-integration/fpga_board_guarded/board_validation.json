@@ -1,0 +1,13 @@
+{
+  "state": "failed",
+  "enqueued_utc": "2026-12-10T06:11:35.748077+00:00",
+  "scope": "actual RF board outputs for 220 reference inputs in 128/92 batches; JTAG host wall times include fixed 10s waits",
+  "updated_utc": "2026-12-10T06:15:31.457948+00:00",
+  "wns_ns": 14.418,
+  "setup_endpoints": 24880,
+  "validated_utc": "2026-12-10T06:15:15.959065+00:00",
+  "started_utc": "2026-12-10T06:15:15.971229+00:00",
+  "batches": [],
+  "error": "FPGA output mismatch or malformed output; inspect /home/user/ai-toolchain-benchmark-20261208/rf/zynq7_rf_axi_rtl_20261210/fpga_board_guarded/batch_0_128.check.json",
+  "ended_utc": "2026-12-10T06:15:31.457930+00:00"
+}
