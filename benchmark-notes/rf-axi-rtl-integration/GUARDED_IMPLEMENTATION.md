@@ -1,0 +1,7 @@
+# Zynq RF system implementation
+
+On 2026-12-10, the earlier RF board implementation queue was still waiting, with no child process, behind several large synthesis jobs. The prior waiting queue state was saved in the remote experiment directory before replacing it. The already validated RF block design was started under queue_guarded.py at 06:08:10 UTC with about 29.46 GiB available. Vivado synthesis started at 06:08:20 UTC.
+
+The guarded run uses one Vivado job, at most two Vivado threads, and lowers CPU priority. When Linux MemAvailable drops below 16 GiB the wrapper pauses the launched process group, resuming above 20 GiB. This is a precaution, not a guarantee that every possible separately detached child is controlled; monitor the actual processes and system memory. Existing large syntheses were not stopped. The wrapper stores elapsed wall, separately tracked pause time, process state and terminal transcript marker. The Tcl prints separate synthesis and implementation wall times. Record includes waiting once the wrapper starts, not prior development time or the previous queue's wait.
+
+This is a running experiment. Successful block-design validation is not equivalent to synthesis, timing closure, a working bitstream, or FPGA inference. Review terminal state, actual Vivado logs, reports, output artifacts, and matching model outputs before claiming any of those. No device is programmed by these scripts.
