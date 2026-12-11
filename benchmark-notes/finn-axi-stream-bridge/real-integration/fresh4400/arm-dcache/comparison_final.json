@@ -1,0 +1,107 @@
+{
+  "state": "completed",
+  "generated_utc": "2026-12-11T08:15:45.917266+00:00",
+  "scope": "same quantized RF model and 4400 inputs, physical ARM both caches vs prior CPU and FPGA",
+  "samples": 4400,
+  "input_sha256": "6925539e96f27ef498ab8a43811e24be0ed5b057487e7ce4518424f2acc03fb4",
+  "caveats": [
+    "ARM instruction/data caches and MMU enabled; bare-metal DDR code/stack and strongly-ordered OCM buffers, not optimized Linux",
+    "CPU phase sum direct OCM copies/model; FPGA includes CPU AXI copy/poll/read; ARM no-cache is model-only",
+    "nominal 650 MHz and PMU not independently calibrated",
+    "separate runs, differing design interfaces, memory placement, reset and cache warming; JTAG and pre/post processing excluded"
+  ],
+  "results": {
+    "ARM_both_caches": {
+      "phase_order": [
+        "input_copy",
+        "model",
+        "output_copy"
+      ],
+      "phase_timing": [
+        {
+          "min_cycles": 28516,
+          "median_cycles": 28739.0,
+          "p95_nearest_rank_cycles": 28809,
+          "max_cycles": 28901,
+          "median_nominal_ms_650mhz": 0.04421384615384615
+        },
+        {
+          "min_cycles": 41440062,
+          "median_cycles": 41449706.5,
+          "p95_nearest_rank_cycles": 41455133,
+          "max_cycles": 41461775,
+          "median_nominal_ms_650mhz": 63.76877923076923
+        },
+        {
+          "min_cycles": 1735,
+          "median_cycles": 1774.0,
+          "p95_nearest_rank_cycles": 1972,
+          "max_cycles": 2022,
+          "median_nominal_ms_650mhz": 0.0027292307692307694
+        }
+      ],
+      "sum_of_per_frame_phases": {
+        "min_cycles": 41470592,
+        "median_cycles": 41480245.0,
+        "p95_nearest_rank_cycles": 41485651,
+        "max_cycles": 41492256,
+        "median_nominal_ms_650mhz": 63.81576153846154
+      }
+    },
+    "ARM_icache": {
+      "matched_scores_vs_cached_arm": 48400,
+      "timing": {
+        "min_cycles": 11159626,
+        "median_cycles": 11159626.0,
+        "p95_nearest_rank_cycles": 11159626,
+        "max_cycles": 11159697,
+        "median_nominal_ms_650mhz": 17.168655384615384
+      },
+      "timing_scope": "direct OCM copy, model, copy"
+    },
+    "ARM_no_cache": {
+      "matched_scores_vs_cached_arm": 48400,
+      "timing": {
+        "min_cycles": 13439793,
+        "median_cycles": 13445505.0,
+        "p95_nearest_rank_cycles": 13449945,
+        "max_cycles": 13455441,
+        "median_nominal_ms_650mhz": 20.685392307692307
+      },
+      "timing_scope": "model only"
+    },
+    "FINN": {
+      "matched_scores_vs_cached_arm": 48400,
+      "timing": {
+        "min_cycles": 1043485,
+        "median_cycles": 1043514.0,
+        "p95_nearest_rank_cycles": 1043514,
+        "max_cycles": 1043533,
+        "median_nominal_ms_650mhz": 1.605406153846154
+      },
+      "timing_scope": "AXI input, poll, output"
+    },
+    "direct_HLS": {
+      "matched_scores_vs_cached_arm": 48400,
+      "timing": {
+        "min_cycles": 580608,
+        "median_cycles": 580617.0,
+        "p95_nearest_rank_cycles": 580617,
+        "max_cycles": 580635,
+        "median_nominal_ms_650mhz": 0.8932569230769231
+      },
+      "timing_scope": "AXI input, poll, output"
+    },
+    "direct_RTL": {
+      "matched_scores_vs_cached_arm": 48400,
+      "timing": {
+        "min_cycles": 5269210,
+        "median_cycles": 5269242.0,
+        "p95_nearest_rank_cycles": 5269242,
+        "max_cycles": 5269258,
+        "median_nominal_ms_650mhz": 8.106526153846154
+      },
+      "timing_scope": "AXI input, poll, output"
+    }
+  }
+}
