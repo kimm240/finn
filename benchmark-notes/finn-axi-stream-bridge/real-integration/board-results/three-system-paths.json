@@ -1,0 +1,60 @@
+{
+  "generated_utc": "2026-12-11T02:49:06.622882+00:00",
+  "scope": "whole routed PS/AXI/accelerator system on same Arty Z7-20, same RF integer model and 220 matched inputs",
+  "caveats": [
+    "Board LUT/FF/DSP/BRAM include the integrated infrastructure; design interfaces and buffering differ.",
+    "Vivado synth and implementation wall times use separate commands/sessions under different host loads and exclude model creation and prior RTL generation. Implementation includes bitstream generation.",
+    "650MHz CPU and 25MHz FPGA configured; clocks and PMU not independently calibrated; caches/MMU off. Per-inference time includes CPU AXI transfers, excludes JTAG and preprocessing/postprocessing.",
+    "Agent development time is not recorded; no comparison of developer productivity can be drawn."
+  ],
+  "paths": {
+    "FINN": {
+      "board_samples": 220,
+      "matched_integer_outputs": 2420,
+      "LUT": 18117,
+      "FF": 6343,
+      "DSP": 1,
+      "BRAM_tiles": 9.5,
+      "wns_ns": 22.981,
+      "synthesis_wall_seconds": 212.103,
+      "implementation_through_bitstream_wall_seconds": 146.431,
+      "system_invocation_wall_seconds": 387.48008040399964,
+      "end_to_end_nominal_median_ms": 1.605406153846154,
+      "end_to_end_nominal_p95_ms": 1.605406153846154,
+      "accelerator_counter_cycles": 36129.0,
+      "agent_development_seconds": null
+    },
+    "direct_HLS": {
+      "board_samples": 220,
+      "matched_integer_outputs": 2420,
+      "LUT": 3733,
+      "FF": 3958,
+      "DSP": 72,
+      "BRAM_tiles": 46.5,
+      "wns_ns": 19.629,
+      "synthesis_wall_seconds": 266.722,
+      "implementation_through_bitstream_wall_seconds": 113.448,
+      "system_invocation_wall_seconds": 410.0010157889992,
+      "end_to_end_nominal_median_ms": 0.8932569230769231,
+      "end_to_end_nominal_p95_ms": 0.8932569230769231,
+      "accelerator_counter_cycles": null,
+      "agent_development_seconds": null
+    },
+    "direct_RTL": {
+      "board_samples": 220,
+      "matched_integer_outputs": 2420,
+      "LUT": 8550,
+      "FF": 930,
+      "DSP": 4,
+      "BRAM_tiles": 0.0,
+      "wns_ns": 14.639,
+      "synthesis_wall_seconds": 277.574,
+      "implementation_through_bitstream_wall_seconds": 120.051,
+      "system_invocation_wall_seconds": 428.1148699450023,
+      "end_to_end_nominal_median_ms": 8.106526153846154,
+      "end_to_end_nominal_p95_ms": 8.106526153846154,
+      "accelerator_counter_cycles": 198658.0,
+      "agent_development_seconds": null
+    }
+  }
+}
