@@ -9,3 +9,5 @@ The FPGA receives 128-sample batches through the existing bare-metal AXI bridge.
 The benchmark scripts assume the existing workspace, reference model, fixed bitstream, ARM binary and data; they do not republish the dataset. The FPGA bitstream SHA-256 at run start is `9a250b5788a761f636cd5f71fe4bc20da2ffac289c117ac61a223561d05bd939`. Elapsed batch process time is not agent development time or FPGA inference latency.
 
 **Later update:** all 4,400 FINN frames completed and all 48,400 integer outputs matched the native reference. See `finn-board-result.md` for board accuracy, QONNX coverage and timing scope. Direct HLS then started; direct RTL remains conditional.
+
+**Later update:** the direct RTL board run also completed all 4,400 frames. All three physical designs' 48,400 integer outputs were directly compared equal; see `all-three-board-results.md`. Earlier pending statements describe the state at their observation time.
