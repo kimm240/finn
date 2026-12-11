@@ -1,0 +1,5 @@
+# All 4,400 fresh frames checked against QONNX
+
+The host QONNX model executed all 4,400 fresh RF input tensors and matched all 48,400 integer outputs of the native C++ reference, with zero mismatches. Independently, the actual Arty Z7-20 FINN board output had already matched those same native-reference output records for all 4,400 inputs. Therefore, through that shared reference and identical input fixture, board and QONNX integer outputs agree on all 48,400 values.
+
+The QONNX verification command took 272.543 s wall under concurrent workstation load. This is host software verification time, not FPGA latency or agent development time. See `qonnx-all4400-result.json`, `check-qonnx-all4400.py`, and `finn-board-result.md` for the separate board measurement and accuracy. The frames are held out from the original model's training/validation selection but are from the same RadioML corpus; this test does not prove accuracy outside that corpus. Direct HLS and RTL board runs are separate, sequential jobs and must be assessed from their own final results.
