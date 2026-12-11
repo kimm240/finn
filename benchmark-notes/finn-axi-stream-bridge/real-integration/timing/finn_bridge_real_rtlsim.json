@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "finn-zynq25-system",
+  "stage": "bridge-real-rtlsim",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/rf/finn_axi_bridge_real_rtlsim_20261211",
+  "argv": [
+    "bash",
+    "run.sh"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "completed",
+  "wrapper_pid": 8577,
+  "start_utc": "2026-12-11T00:53:10.934075+00:00",
+  "child_pid": 8578,
+  "child_start_utc": "2026-12-11T00:53:10.934574+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-11T00:53:52.536067+00:00",
+  "wall_seconds": 41.601958825,
+  "child_user_cpu_seconds": 41.388604,
+  "child_system_cpu_seconds": 0.885196
+}
