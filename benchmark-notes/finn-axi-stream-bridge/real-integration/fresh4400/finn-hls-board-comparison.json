@@ -1,0 +1,78 @@
+{
+  "scope": "two physical board designs, identical 4400 RF frames, same integer reference; direct FPGA outputs checked against each other",
+  "samples": 4400,
+  "exact_integer_output_values": 48400,
+  "finn_hls_exact": true,
+  "board_correct": 1260,
+  "fp32_correct": 1304,
+  "fp32_class_agreement": 3686,
+  "input_batch_sha256": {
+    "0": "b6141e22bda891fa090d54c04063c29a1d6f3ced8cb0cc115cff9fd06ee092ec",
+    "128": "903ec5fcd5bbc7304ce29f2b127aced7664b3fc8009366c4e9edb20527554ef5",
+    "256": "bb0c87cc22cb0f0b4bc56a1bee0a6f5cbee1e036419150df636420227a18b713",
+    "384": "7bb022ec417a54eb3471da2109de32fe3e6b9b1dd0fdd82546b427b17d7fc5a1",
+    "512": "717cedd2a4853ef9cb04a78db5072e0b765243b7ddbc105bd39197a937413c1a",
+    "640": "1d654e3086a87964281e5317720309f9517b93d07523cff3688602d3983ca504",
+    "768": "bbab99fcfd9db0f3e2a7f07003f9050ab292ee7bb4f5a8daadcb6bb4be02f57f",
+    "896": "f28382a4e31df080399d8b2bc074174a4f86e238a0841c40e0621850813bf12a",
+    "1024": "060ee70af6110d2e92333144a290c3a6d9c7b39004703e984b75052fdffb2175",
+    "1152": "513c267aea28062c70d6244104c5406628c790d9e9e85ed9112dc65f7a886339",
+    "1280": "1913564615ba730974e6b8896e6ad075b293e87d6da3a9cc4930ad501378dc48",
+    "1408": "6d75d59aa536ac793cdcc01d174438ee347757e7c34b97dbeca3a45315d13033",
+    "1536": "228922b9c495936c8632d15f9f08540dac22f5bb5db767091ab01358d17ccd6b",
+    "1664": "41ad81801d5ddaad49f43d2699be24d746ed61b9e5809b8dce834b1028833c68",
+    "1792": "bd380827a16b6d6ef4059b0025f721633f8e95ef1080c83714a13f99351057f1",
+    "1920": "a1b8fee31d1d40fdc2c2a43f252967aaf2460c5913e3f9cfbac210ea0ab0e6e7",
+    "2048": "d02ef9b9a5f868cbba1da1e3273911436ba6ce06eecf16ff7cf780e9b6bbfc08",
+    "2176": "c29b185a864485a8fcc70871b286e99b9a85a758d163431c02155a120f5ad04d",
+    "2304": "2ab55c4edf2a7af0d0b832247331f5d3a1f4afa1df46fa45bccb39f32dab6b8d",
+    "2432": "28430aceab87ba90589b203579d40453853bb39398946eeafa77614152de477e",
+    "2560": "a71e0496d42c0978829cb8bd5be7ae4d3feadb7b498fb96846dc9e42fc4b7451",
+    "2688": "b3c200fc4c536e390c94613764602212a6d92d5c5f62807c95dbf34bc838a6ef",
+    "2816": "86da64791fbdb41fe687471bc8d18874d7eb42d75a371e22894862fb6f9e788b",
+    "2944": "76153d913ced7a52e1f9a58ae1aa60f2f6f831007292a2fb374841a551a595f1",
+    "3072": "73ec77d203c63544019ee35235a50ebd31d12764241bb39d493e452095dd0051",
+    "3200": "0f8d0f3a08eca7a0853b33242dec65d926ceca788cc7cc70ef336d18327a2b48",
+    "3328": "7ae76aa1dd3684404b2434ee937a3641f799d05619c1218dbc04166fa170db4a",
+    "3456": "05f56862966f873fa8cf17c88143551766f03d3f419d9767410cea1d1d6f37c9",
+    "3584": "a4640605d4e3eca8f18428e02e997b8901f4ddf9e5449ef93522fc6e2c7745ea",
+    "3712": "d8715fedc7285b0ef0375144c788528c107e5ccfad7da66daa1aabdfd93b1e25",
+    "3840": "fb6bf1e194dc300295c6a7ed62f7e0a3f65b0c724304950e7f11a881ae8c55a7",
+    "3968": "35604c810794dd78840889c42a58ebd0da948b6e7c2247a1346a8f3f7cc351cb",
+    "4096": "8b0b6855b17b17f2de4533b0ed37ec0b1d02b092554698f838e0403d7bb97dc3",
+    "4224": "64c538a35d69db748ca6d95e3a45b7fe677f2e4b426d3c35a52824562e260f31",
+    "4352": "c8ae94b6f059e3bf6fbef6f9ae34023507cd2e3ac866be1c4a433d4e77409a5f"
+  },
+  "timing": {
+    "FINN": {
+      "end_to_end_median_cpu_cycles": 1043514.0,
+      "phase_median_cpu_cycles": [
+        99873.0,
+        939852.0,
+        3789.0
+      ],
+      "end_to_end_nominal_median_ms_650MHz": 1.605406153846154,
+      "fpga_wrapper_counter_cycles": 36129.0,
+      "board_command_wall_seconds": 554.6747885940003,
+      "bitstream_sha256": "9a250b5788a761f636cd5f71fe4bc20da2ffac289c117ac61a223561d05bd939"
+    },
+    "HLS": {
+      "end_to_end_median_cpu_cycles": 580617.0,
+      "phase_median_cpu_cycles": [
+        31683.0,
+        545151.0,
+        3783.0
+      ],
+      "end_to_end_nominal_median_ms_650MHz": 0.8932569230769231,
+      "fpga_wrapper_counter_cycles": null,
+      "board_command_wall_seconds": 555.5243621499994,
+      "bitstream_sha256": "614128bc7b001b42f09a9172db1bda356beb6c3a30d70270ba107227f5e3c294"
+    }
+  },
+  "caveats": [
+    "CPU 650MHz and FPGA 25MHz configured, not independently calibrated; PMU uncalibrated; caches and MMU disabled.",
+    "Different AXI write counts, buffering and arithmetic architectures; per-frame time includes AXI phases but excludes JTAG, pre/postprocessing.",
+    "FP32 is differently quantized; held-out frames are from same RadioML corpus.",
+    "Agent development time was not independently measured."
+  ]
+}
