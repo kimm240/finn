@@ -2,7 +2,7 @@
 
 A previously built bare-metal Cortex-A9 executable enables instruction cache, data cache and MMU, keeps JTAG-visible input/output buffers strongly ordered in OCM, and uses cacheable DDR for code and stack. Its source and weights match the same integer RF implementation used for the existing CPU baseline. A prior five-frame check of this exact DDR-stack executable matched 55/55 scores. This is not a 4,400-frame validation.
 
-`queue_after_icache.py` waits for the current 4,400-frame instruction-cache-only board job to finish and match all 48,400 scores, then starts `run_all.py`. This serializes board resets and avoids competing JTAG jobs. The new run uses the same saved FINN inputs and scores, checks cache/MMU control registers and every result, records input copy/model/output copy phase counters and a separate elapsed board-job timer, and stops on the first error. At creation it was waiting; no new full-run timing or correctness result is claimed.
+`queue_after_icache.py` waits for the current 4,400-frame instruction-cache-only board job to finish and match all 48,400 scores, then starts `run_all.py`. This serializes board resets and avoids competing JTAG jobs. The new run uses the same saved FINN inputs and scores, checks cache/MMU control registers and every result, records input copy/model/output copy phase counters and a separate elapsed board-job timer, and stops on the first error. The run has started. An interim 1,024-frame snapshot matched 11,264 scores against each previous CPU and FPGA path; full-run timing and correctness remain pending.
 
 The experiment still uses bare metal, noncacheable JTAG buffers, a 128-frame warm-up interval and a nominal uncalibrated 650 MHz/PMU; it is not an optimized Linux inference baseline. CPU direct memory copies differ from FPGA AXI copy/poll/read, and separate runs are affected by different data placement and cache warm-up. FPGA synthesis is not part of the CPU run.
 
@@ -10,3 +10,8 @@ Scripts rely on the original remote workspace, board bitstream, XSDB, prebuilt E
 
 
 `queue_final_comparison.py` separately waits for the data-cache job to finish, verifies the exact input bytes and 48,400 scores against the previous CPU and all three FPGA runs, then records phase and total timing statistics. It remains waiting; the comparison has not run yet.
+
+
+## Interim observation
+
+For the first 1,024 frames, the both-cache/MMU ARM run measured a median 63.816 ms for input copy + model + output copy, versus 17.169 ms for the I-cache-only run over those frames. The former places code/stack in cacheable DDR with OCM I/O; the latter uses an OCM-linked program and stack, so this result does not isolate the effect of data cache. Both use the nominal, uncalibrated 650 MHz/PMU. A previous five-frame profiling run recorded cache access event count 2,375,093 with two zero event counts; event configuration and interpretation have not been independently validated, so those figures do not establish a cache-miss diagnosis. See `cross_path_partial_1024.json`; no controlled speedup or root cause is claimed.
