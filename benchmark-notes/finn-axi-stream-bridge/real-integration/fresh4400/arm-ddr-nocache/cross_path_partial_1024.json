@@ -1,0 +1,71 @@
+{
+  "state": "partial",
+  "samples": 1024,
+  "scope": "same first 1024 inputs; separate ARM and FPGA physical runs",
+  "input_sha256": "2bdb1d3366150b8c8c1dcfc517d12c6017784aa376ac006d4a571a1b8f7ac250",
+  "caveats": [
+    "bare-metal instruction/data caches and MMU disabled; code and stack in DDR; not an optimized Linux baseline",
+    "configured 650 MHz and PMU not independently calibrated",
+    "FPGA AXI path includes polling; CPU phase sum measures direct OCM copy, model and output copy; boundaries differ",
+    "JTAG, preprocessing, postprocessing excluded",
+    "board is reset per 128-frame batch; no data or instruction cache",
+    "DDR cache control changes MMU and caches together; not a data-cache-only attribution",
+    "different timing boundaries and memory layouts; no controlled FPGA speedup"
+  ],
+  "results": {
+    "ARM_DDR_nocache": {
+      "matched_scores": 11264,
+      "timing": {
+        "median_cycles": 45231111.0,
+        "p95_cycles": 45254085,
+        "median_nominal_ms_650mhz": 69.58632461538461
+      },
+      "phase_median_cycles": [
+        38935.0,
+        45190374.0,
+        1805.0
+      ]
+    },
+    "ARM_DDR_cached": {
+      "matched_scores": 11264,
+      "timing": {
+        "median_cycles": 41480262.5,
+        "p95_cycles": 41487289,
+        "median_nominal_ms_650mhz": 63.81578846153846
+      }
+    },
+    "ARM_OCM_icache": {
+      "matched_scores": 11264,
+      "timing": {
+        "median_cycles": 11159626.0,
+        "p95_cycles": 11159626,
+        "median_nominal_ms_650mhz": 17.168655384615384
+      }
+    },
+    "FINN": {
+      "matched_scores": 11264,
+      "timing": {
+        "median_cycles": 1043514.0,
+        "p95_cycles": 1043514,
+        "median_nominal_ms_650mhz": 1.605406153846154
+      }
+    },
+    "direct_HLS": {
+      "matched_scores": 11264,
+      "timing": {
+        "median_cycles": 580617.0,
+        "p95_cycles": 580617,
+        "median_nominal_ms_650mhz": 0.8932569230769231
+      }
+    },
+    "direct_RTL": {
+      "matched_scores": 11264,
+      "timing": {
+        "median_cycles": 5269242.0,
+        "p95_cycles": 5269242,
+        "median_nominal_ms_650mhz": 8.106526153846154
+      }
+    }
+  },
+  "generated_utc": "2026-12-11T08:17:49.323180+00:00"
+}
