@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "enqueued_utc": "2026-12-11T00:55:58.805169+00:00",
+  "scope": "actual FINN RF board outputs for 220 reference inputs in 128/92 batches; JTAG host wall times include fixed 10s waits",
+  "updated_utc": "2026-12-11T00:59:19.996420+00:00",
+  "wns_ns": 22.981,
+  "setup_endpoints": 16163,
+  "validated_utc": "2026-12-11T00:58:48.975618+00:00",
+  "started_utc": "2026-12-11T00:58:48.985562+00:00",
+  "batches": [
+    {
+      "offset": 0,
+      "count": 128,
+      "check": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_finn_axi_retry_20261211/fpga_board_guarded/batch_0_128.check.json",
+      "timing": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_finn_axi_retry_20261211/fpga_board_guarded/batch_0_128.timing.json",
+      "cpu_counter_nonzero": true
+    },
+    {
+      "offset": 128,
+      "count": 92,
+      "check": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_finn_axi_retry_20261211/fpga_board_guarded/batch_128_92.check.json",
+      "timing": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_finn_axi_retry_20261211/fpga_board_guarded/batch_128_92.timing.json",
+      "cpu_counter_nonzero": true
+    }
+  ],
+  "ended_utc": "2026-12-11T00:59:19.996413+00:00",
+  "matched_outputs": 2420
+}
