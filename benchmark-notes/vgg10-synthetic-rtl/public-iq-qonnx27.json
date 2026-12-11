@@ -1,0 +1,257 @@
+{
+  "scope": "27 exploratory external IQ-like samples; unknown dataset provenance and preprocessing; QONNX CPU only",
+  "input_dtype": "INT8",
+  "input_dequant_scale": 0.015625,
+  "preprocessing": "provisional round(raw*64) clipped to [-128,127]",
+  "samples": [
+    {
+      "index": 4,
+      "source_row": 4,
+      "modulation": "AM-DSB",
+      "snr": 10,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.351837158203125
+    },
+    {
+      "index": 13,
+      "source_row": 13,
+      "modulation": "AM-DSB",
+      "snr": 10,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 7.121921062469482
+    },
+    {
+      "index": 22,
+      "source_row": 22,
+      "modulation": "AM-DSB",
+      "snr": 10,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 7.733659267425537
+    },
+    {
+      "index": 6,
+      "source_row": 6,
+      "modulation": "AM-DSB",
+      "snr": 20,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 9.066604614257812
+    },
+    {
+      "index": 15,
+      "source_row": 15,
+      "modulation": "AM-DSB",
+      "snr": 20,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.841227531433105
+    },
+    {
+      "index": 24,
+      "source_row": 24,
+      "modulation": "AM-DSB",
+      "snr": 20,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.841227531433105
+    },
+    {
+      "index": 8,
+      "source_row": 8,
+      "modulation": "AM-DSB",
+      "snr": 30,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 9.169634819030762
+    },
+    {
+      "index": 17,
+      "source_row": 17,
+      "modulation": "AM-DSB",
+      "snr": 30,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 9.008651733398438
+    },
+    {
+      "index": 26,
+      "source_row": 26,
+      "modulation": "AM-DSB",
+      "snr": 30,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.982892990112305
+    },
+    {
+      "index": 54,
+      "source_row": 54,
+      "modulation": "AM-SSB",
+      "snr": 10,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.210171699523926
+    },
+    {
+      "index": 63,
+      "source_row": 63,
+      "modulation": "AM-SSB",
+      "snr": 10,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.197293281555176
+    },
+    {
+      "index": 72,
+      "source_row": 72,
+      "modulation": "AM-SSB",
+      "snr": 10,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.48062515258789
+    },
+    {
+      "index": 56,
+      "source_row": 56,
+      "modulation": "AM-SSB",
+      "snr": 20,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 9.865084648132324
+    },
+    {
+      "index": 65,
+      "source_row": 65,
+      "modulation": "AM-SSB",
+      "snr": 20,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 10.187052726745605
+    },
+    {
+      "index": 74,
+      "source_row": 74,
+      "modulation": "AM-SSB",
+      "snr": 20,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 10.116218566894531
+    },
+    {
+      "index": 58,
+      "source_row": 58,
+      "modulation": "AM-SSB",
+      "snr": 30,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 10.463946342468262
+    },
+    {
+      "index": 67,
+      "source_row": 67,
+      "modulation": "AM-SSB",
+      "snr": 30,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 10.367352485656738
+    },
+    {
+      "index": 76,
+      "source_row": 76,
+      "modulation": "AM-SSB",
+      "snr": 30,
+      "pred_class": 20,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 10.489703178405762
+    },
+    {
+      "index": 104,
+      "source_row": 104,
+      "modulation": "WBFM",
+      "snr": 10,
+      "pred_class": 22,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 12.344236373901367
+    },
+    {
+      "index": 113,
+      "source_row": 113,
+      "modulation": "WBFM",
+      "snr": 10,
+      "pred_class": 22,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 11.951433181762695
+    },
+    {
+      "index": 122,
+      "source_row": 122,
+      "modulation": "WBFM",
+      "snr": 10,
+      "pred_class": 22,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 12.054463386535645
+    },
+    {
+      "index": 106,
+      "source_row": 106,
+      "modulation": "WBFM",
+      "snr": 20,
+      "pred_class": 22,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.203731536865234
+    },
+    {
+      "index": 115,
+      "source_row": 115,
+      "modulation": "WBFM",
+      "snr": 20,
+      "pred_class": 22,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 8.332518577575684
+    },
+    {
+      "index": 124,
+      "source_row": 124,
+      "modulation": "WBFM",
+      "snr": 20,
+      "pred_class": 22,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 7.257148265838623
+    },
+    {
+      "index": 108,
+      "source_row": 108,
+      "modulation": "WBFM",
+      "snr": 30,
+      "pred_class": 10,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 5.009814739227295
+    },
+    {
+      "index": 117,
+      "source_row": 117,
+      "modulation": "WBFM",
+      "snr": 30,
+      "pred_class": 10,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 5.119284152984619
+    },
+    {
+      "index": 126,
+      "source_row": 126,
+      "modulation": "WBFM",
+      "snr": 30,
+      "pred_class": 10,
+      "range_clipped_fraction": 0.0,
+      "logit_max": 5.106404781341553
+    }
+  ],
+  "predicted_class_counts": {
+    "20": 18,
+    "22": 6,
+    "10": 3
+  },
+  "wall_seconds": 10.6292348700008
+}
