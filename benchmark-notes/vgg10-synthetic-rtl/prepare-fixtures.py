@@ -21,4 +21,4 @@ for name,x in candidates:
 selected=[res[0],res[3],res[4]]
 np.save(out/'inputs.npy',np.concatenate([x[1] for x in selected],axis=0))
 np.save(out/'expected.npy',np.concatenate([x[2] for x in selected],axis=0))
-(out/'fixture.json').write_text(json.dumps({'scope':'three synthetic int4 inputs for full VGG10 stitched RTL; not real RF accuracy','cases':[{'name':x[0],'class':int(x[2].item())} for x in selected],'reference_wall_seconds':time.monotonic()-t},indent=2)+'\n')
+(out/'fixture.json').write_text(json.dumps({'scope':'three synthetic INT8 inputs restricted to -8 through 7 for full VGG10 stitched RTL; not real RF accuracy','cases':[{'name':x[0],'class':int(x[2].item())} for x in selected],'reference_wall_seconds':time.monotonic()-t},indent=2)+'\n')
