@@ -5,7 +5,7 @@ from finn.builder.build_dataflow_config import DataflowBuildConfig,DataflowOutpu
 from finn.builder.build_dataflow_steps import verify_step,prepare_for_stitched_ip_rtlsim
 root=Path(__file__).resolve().parent; fixture=root/'real_robustness_synthetic_20261211';out=root/'finn_4d_synthetic3_rtlsim_20261211'
 out.mkdir(exist_ok=False);(out/"intermediate_models").mkdir();shutil.copy2(root/"finn_4d_rtlsim/intermediate_models/dataflow_parent.onnx",out/"intermediate_models/dataflow_parent.onnx");t=time.monotonic()
-d={'status':'started','scope':'three synthetic INT4 inputs, VGG10 output class only, ZCU104 target; not real RF accuracy'}
+d={'status':'started','scope':'three synthetic INT8 inputs restricted to -8 through 7, VGG10 output class only, ZCU104 target; not real RF accuracy'}
 try:
  m=ModelWrapper(str(root/'finn_4d_rtlsim/intermediate_models/step_create_stitched_ip.onnx'))
  cfg=DataflowBuildConfig(output_dir=str(out),fpga_part='xczu7ev-ffvc1156-2-e',synth_clk_period_ns=10,generate_outputs=[DataflowOutputType.STITCHED_IP],verify_steps=[VerificationStepType.STITCHED_IP_RTLSIM],verify_input_npy=str(fixture/'inputs.npy'),verify_expected_output_npy=str(fixture/'expected.npy'),save_intermediate_models=True,verify_batch_size=3,enable_build_pdb_debug=False)
