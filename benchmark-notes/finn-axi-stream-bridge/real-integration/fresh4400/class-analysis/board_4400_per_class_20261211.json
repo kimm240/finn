@@ -1,0 +1,412 @@
+{
+  "state": "completed",
+  "scope": "physical FINN RF output versus FP32 ONNX on 4400 fresh frames from RadioML2016.10a, same original weights with different quantization; same corpus as training, not independently collected",
+  "samples": 4400,
+  "rows": [
+    {
+      "class": "8PSK",
+      "samples": 400,
+      "fp32_correct": 128,
+      "board_correct": 114,
+      "fp32_board_agree": 322,
+      "board_only_correct": 14,
+      "fp32_only_correct": 28
+    },
+    {
+      "class": "AM-DSB",
+      "samples": 400,
+      "fp32_correct": 283,
+      "board_correct": 293,
+      "fp32_board_agree": 378,
+      "board_only_correct": 10,
+      "fp32_only_correct": 0
+    },
+    {
+      "class": "AM-SSB",
+      "samples": 400,
+      "fp32_correct": 332,
+      "board_correct": 300,
+      "fp32_board_agree": 354,
+      "board_only_correct": 0,
+      "fp32_only_correct": 32
+    },
+    {
+      "class": "BPSK",
+      "samples": 400,
+      "fp32_correct": 47,
+      "board_correct": 37,
+      "fp32_board_agree": 336,
+      "board_only_correct": 1,
+      "fp32_only_correct": 11
+    },
+    {
+      "class": "CPFSK",
+      "samples": 400,
+      "fp32_correct": 93,
+      "board_correct": 141,
+      "fp32_board_agree": 334,
+      "board_only_correct": 48,
+      "fp32_only_correct": 0
+    },
+    {
+      "class": "GFSK",
+      "samples": 400,
+      "fp32_correct": 84,
+      "board_correct": 79,
+      "fp32_board_agree": 334,
+      "board_only_correct": 5,
+      "fp32_only_correct": 10
+    },
+    {
+      "class": "PAM4",
+      "samples": 400,
+      "fp32_correct": 181,
+      "board_correct": 119,
+      "fp32_board_agree": 304,
+      "board_only_correct": 0,
+      "fp32_only_correct": 62
+    },
+    {
+      "class": "QAM16",
+      "samples": 400,
+      "fp32_correct": 16,
+      "board_correct": 34,
+      "fp32_board_agree": 315,
+      "board_only_correct": 19,
+      "fp32_only_correct": 1
+    },
+    {
+      "class": "QAM64",
+      "samples": 400,
+      "fp32_correct": 115,
+      "board_correct": 115,
+      "fp32_board_agree": 303,
+      "board_only_correct": 25,
+      "fp32_only_correct": 25
+    },
+    {
+      "class": "QPSK",
+      "samples": 400,
+      "fp32_correct": 8,
+      "board_correct": 20,
+      "fp32_board_agree": 327,
+      "board_only_correct": 13,
+      "fp32_only_correct": 1
+    },
+    {
+      "class": "WBFM",
+      "samples": 400,
+      "fp32_correct": 17,
+      "board_correct": 8,
+      "fp32_board_agree": 379,
+      "board_only_correct": 0,
+      "fp32_only_correct": 9
+    }
+  ],
+  "confusion_matrix_order": [
+    "8PSK",
+    "AM-DSB",
+    "AM-SSB",
+    "BPSK",
+    "CPFSK",
+    "GFSK",
+    "PAM4",
+    "QAM16",
+    "QAM64",
+    "QPSK",
+    "WBFM"
+  ],
+  "board_confusion_matrix": [
+    [
+      114,
+      15,
+      101,
+      5,
+      88,
+      2,
+      1,
+      10,
+      16,
+      32,
+      16
+    ],
+    [
+      3,
+      293,
+      73,
+      0,
+      19,
+      6,
+      0,
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      15,
+      34,
+      300,
+      0,
+      44,
+      0,
+      1,
+      1,
+      0,
+      0,
+      5
+    ],
+    [
+      39,
+      16,
+      130,
+      37,
+      80,
+      14,
+      5,
+      18,
+      42,
+      7,
+      12
+    ],
+    [
+      23,
+      22,
+      94,
+      0,
+      141,
+      82,
+      0,
+      3,
+      0,
+      6,
+      29
+    ],
+    [
+      22,
+      69,
+      93,
+      0,
+      84,
+      79,
+      0,
+      3,
+      2,
+      12,
+      36
+    ],
+    [
+      23,
+      12,
+      79,
+      15,
+      58,
+      0,
+      119,
+      13,
+      77,
+      1,
+      3
+    ],
+    [
+      82,
+      15,
+      66,
+      23,
+      42,
+      0,
+      13,
+      34,
+      102,
+      15,
+      8
+    ],
+    [
+      80,
+      11,
+      41,
+      15,
+      42,
+      0,
+      16,
+      52,
+      115,
+      14,
+      14
+    ],
+    [
+      69,
+      17,
+      106,
+      9,
+      109,
+      29,
+      3,
+      13,
+      10,
+      20,
+      15
+    ],
+    [
+      3,
+      261,
+      82,
+      0,
+      27,
+      16,
+      0,
+      0,
+      1,
+      2,
+      8
+    ]
+  ],
+  "board_batch_sha256": [
+    {
+      "file": "batch_0000_128.output.bin",
+      "sha256": "d9c82037931f69dad3a67674df4be50c17d40c9865850f3d07fe80dd34003a64"
+    },
+    {
+      "file": "batch_0128_128.output.bin",
+      "sha256": "fe4511cb6ab3071a2f7f7dbdc1240220bc7f414bb0e6d86c510faa565e24c845"
+    },
+    {
+      "file": "batch_0256_128.output.bin",
+      "sha256": "c44045c4279c89506d7f990bf40666dbb0084fd1d215563f5a197380ed1b7fa5"
+    },
+    {
+      "file": "batch_0384_128.output.bin",
+      "sha256": "c7c4bfad8ed951982a5e4db664ecea7e8d0e4370df11259384aaf55f4399732c"
+    },
+    {
+      "file": "batch_0512_128.output.bin",
+      "sha256": "f3824aa8a279acb4e66829453fbfa4ea26dcfcf6269313a9c38c182ec1a6f92c"
+    },
+    {
+      "file": "batch_0640_128.output.bin",
+      "sha256": "b4404c85129d0ebaf94c51cd4dfa9dd6ca88a2269c918a6703066770612ef001"
+    },
+    {
+      "file": "batch_0768_128.output.bin",
+      "sha256": "c2b12efb7a6696bc7a2aea4172d551734175fe169ac998334d6718bd021aafba"
+    },
+    {
+      "file": "batch_0896_128.output.bin",
+      "sha256": "d6a068fbe3c4c4920276057279daa1e369a2f807f8fcd219a2c6519c52c2b245"
+    },
+    {
+      "file": "batch_1024_128.output.bin",
+      "sha256": "64a357c356c5c39eebdffbd71ba957d31d61d7b37f629626cefd50a56909398c"
+    },
+    {
+      "file": "batch_1152_128.output.bin",
+      "sha256": "45d41d297fa143f7982cf6fbd8961159431790093cad06025173c95b1d29fe11"
+    },
+    {
+      "file": "batch_1280_128.output.bin",
+      "sha256": "ea8a889f7123e216b36f92b69fcb69630435bbcc91d203c63e046b3788dc5356"
+    },
+    {
+      "file": "batch_1408_128.output.bin",
+      "sha256": "fd066abb5e34729915e864989d3c6480bff26760cb98ccd213b2761de4c97369"
+    },
+    {
+      "file": "batch_1536_128.output.bin",
+      "sha256": "99aa9547e538e489b6532e0cec6b6064681c3276b5b72637367d26e8931b91c8"
+    },
+    {
+      "file": "batch_1664_128.output.bin",
+      "sha256": "cb8137f5201bcb90349125d7f45a3be0cc8fba1cd5cdda80faa2f5d50b15e011"
+    },
+    {
+      "file": "batch_1792_128.output.bin",
+      "sha256": "60757e196ce01fce84f77b04127d1f1890ea6dc996041925ecc4447b4db44f30"
+    },
+    {
+      "file": "batch_1920_128.output.bin",
+      "sha256": "6df61c66b715783a34af201aa56f176226ee67d99d61a76bbf0eb72156fb61c7"
+    },
+    {
+      "file": "batch_2048_128.output.bin",
+      "sha256": "70e6904e513ce34dcad81ddec0467feff7620ed7b9a37bcbc6d72b84700c2fe2"
+    },
+    {
+      "file": "batch_2176_128.output.bin",
+      "sha256": "f8d998327e5b47757007e6adefc4215543c357042e7513e9bbd7c5b57ed3da90"
+    },
+    {
+      "file": "batch_2304_128.output.bin",
+      "sha256": "696d0eea80710e5bcd5a9ef17456e6a194d65d0261972fc9a604d1e5c79a66c5"
+    },
+    {
+      "file": "batch_2432_128.output.bin",
+      "sha256": "cd76303f36c0207c2b1e303b25993176599ab837bf041d4246c042d798dde73c"
+    },
+    {
+      "file": "batch_2560_128.output.bin",
+      "sha256": "ec87581931bffd50c7ade96ea0f09ea0675fedb10ca53b76bec7c43443e180ea"
+    },
+    {
+      "file": "batch_2688_128.output.bin",
+      "sha256": "0687ce305ba96c57458b11c8ec6163d67bebf8dde1ebbfbb44b1c671e61e8ac0"
+    },
+    {
+      "file": "batch_2816_128.output.bin",
+      "sha256": "4b24b952758f684109521b0b315417fa0514a76982f94d4c7e7a8a05277ff08d"
+    },
+    {
+      "file": "batch_2944_128.output.bin",
+      "sha256": "c7f684648786d10c8ba543b5c4109776024d0f6cbef1eb9e4e1b0d9a060e7f08"
+    },
+    {
+      "file": "batch_3072_128.output.bin",
+      "sha256": "dd698707e6845c382f76f8d39d4159385427d5d423c9d68ea7779c5a2f9ffefe"
+    },
+    {
+      "file": "batch_3200_128.output.bin",
+      "sha256": "fdf4d9839bf39e2e6e111728a093f7b04fa306badaeda6bdea377a3ac162f4de"
+    },
+    {
+      "file": "batch_3328_128.output.bin",
+      "sha256": "52fd265de1fc563cc83485224dc17e1a1b7fce71b973253fdad98b64b55fd4f7"
+    },
+    {
+      "file": "batch_3456_128.output.bin",
+      "sha256": "589a4b196246ac9c562dd2c3c3afc6d277279814514bdf558819a2ff0e32dfd0"
+    },
+    {
+      "file": "batch_3584_128.output.bin",
+      "sha256": "861e85992184257641d7a99975db08046cc7200c15d2213239574dd41e0f06d7"
+    },
+    {
+      "file": "batch_3712_128.output.bin",
+      "sha256": "d7851659c0f4de8b60ec48a57db2d75c8976b9e735a6cbb5312926b2423ec8a4"
+    },
+    {
+      "file": "batch_3840_128.output.bin",
+      "sha256": "0c1dc0ae900aea5f51fed4ad47344c6a0f52ba740dd2d2e8ffe5f230e3576b7b"
+    },
+    {
+      "file": "batch_3968_128.output.bin",
+      "sha256": "ab7a48b688bdb8ecb6b13fbd106bd4b3d9325ca6170eb2c52ac6d5456dc1bb6d"
+    },
+    {
+      "file": "batch_4096_128.output.bin",
+      "sha256": "ca9da9e5d96b7c0357a1787a7118fa5390372fc842311fbdb4720ae9937cd986"
+    },
+    {
+      "file": "batch_4224_128.output.bin",
+      "sha256": "788c5013cebf1e8e87285afb04a2903a7645d7f333fd9b4a8baefd7355310b33"
+    },
+    {
+      "file": "batch_4352_048.output.bin",
+      "sha256": "c16ea20be4cccea8ec290097ba94e38bea8e8b8b0dd52db1627a93dfa6f8d75c"
+    }
+  ],
+  "fixture_sha256": "3e262a107b56777b443c0977344e2df71b29923429ceb0c8114e4b9d527f30ef",
+  "limitations": [
+    "FINN accuracy represents same integer outputs as direct HLS and RTL verified on these frames; Vitis AI and hls4ml FPGA execution are not represented here",
+    "4400 board outputs already acquired; no new hardware inference or latency measurement",
+    "per-class counts are descriptive, not independent deployment accuracy"
+  ]
+}
