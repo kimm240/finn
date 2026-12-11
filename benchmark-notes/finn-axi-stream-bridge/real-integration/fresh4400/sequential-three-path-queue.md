@@ -7,3 +7,5 @@ At enqueue time the FINN run had matched 1,792/4,400 frames; HLS and RTL had **n
 These records measure test/FPGA process wall time and on-board PMU phases, not the time an agent took to develop each design. Input data is a held-out split from the same RadioML2016.10a corpus, not an independent acquisition. Scripts refer to existing remote workspace paths, bitstreams and data; the dataset itself is not included in this branch.
 
 **Later update:** FINN and direct HLS each completed all 4,400 frames, and their 48,400 board output scores were directly checked equal. The direct RTL run has started and remains separate; see `finn-hls-board-and-vai-host.md` for completed results.
+
+**Later update:** the direct RTL board run also completed all 4,400 frames. All three physical designs' 48,400 integer outputs were directly compared equal; see `all-three-board-results.md`. Earlier pending statements describe the state at their observation time.
