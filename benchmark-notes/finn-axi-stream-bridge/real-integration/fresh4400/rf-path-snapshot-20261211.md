@@ -1,6 +1,6 @@
 # RF ResNet full-model path snapshot
 
-Generated UTC: 2026-12-11T04:46:56.058428+00:00
+Generated UTC: 2026-12-11T05:20:22.790655+00:00
 
 Same quantized RF model/weights and Zynq-7 part for FINN/direct HLS/direct RTL/hls4ml/ScaleHLS unless explicitly stated. Vitis AI uses an equivalent Conv2D float model and different quantization. A running process is not a result.
 
@@ -15,7 +15,7 @@ Same quantized RF model/weights and Zynq-7 part for FINN/direct HLS/direct RTL/h
 | ScaleHLS experimental | generated native C++ 2,420/2,420 on 220 inputs and 352/352 synthetic scores; HLS C simulation 55/55 | no board result | not measured | not measured |
 | Vitis AI 1.3 DPU B512 | equivalent Conv2D model compiled; 2 DPU partitions plus CPU pool/output; max-range host fake quant 1,177/4,400 labels | no DPU execution | no valid DPU synth | not measured |
 
-Processes: hls4ml RF with original transpose HLS running; manually specialized static-transpose RF HLS paused; ScaleHLS RF HLS running. The compiler-generated static and INT8-input versions are queued separately. Process checks are a point-in-time observation; inspect timing records and tool reports for completion. HLS C simulation is not RTL cosimulation or physical inference.
+Processes: hls4ml RF with original transpose HLS paused; manually specialized static-transpose RF HLS paused; ScaleHLS RF HLS paused. The compiler-generated static and INT8-input versions are queued separately. Process checks are a point-in-time observation; inspect timing records and tool reports for completion. HLS C simulation is not RTL cosimulation or physical inference.
 
 All three physical designs completed 4,400 inputs and their 48,400 scores were directly compared equal; full QONNX reference also matched. FP32 accuracy is 1,304/4,400; matching integer boards score 1,260/4,400.
 
