@@ -1,0 +1,20 @@
+{
+  "scope": "same RF quantized model, same Zynq-7 stitched IP; analytic graph estimate versus board wrapper command-to-final-output cycle count",
+  "estimate_cycles": 139353,
+  "measured_wrapper_cycles": 36129.0,
+  "static_over_measured_ratio": 3.8570954081209,
+  "static_minus_measured_cycles": 103224.0,
+  "static_over_measured_percent": 285.70954081209,
+  "estimate_nominal_ms_at_25mhz": 5.57412,
+  "measured_nominal_ms_at_25mhz": 1.44516,
+  "board_full_cpu_to_fpga_to_cpu_nominal_median_ms": 1.605406153846154,
+  "slow_node_cycles": 24576,
+  "analytic_throughput_fps": 1017.2526041666666,
+  "samples": 220,
+  "same_integer_outputs": 2420,
+  "method_caveat": "FINN static analysis sums node cycles on longest graph path and assumes no execution overlap; board wrapper starts on command and stops at final output, excluding CPU AXI copies and preprocessing. These are related but not identical timing boundaries. Throughput is analytic and is not measured.",
+  "clock_caveat": "nominal design configuration, not independently measured",
+  "board_clock_mhz_configured": 25,
+  "pmu_caveat": "32-bit per-phase CPU cycle counter, not independently calibrated",
+  "estimate_report_sha256": "5951f4173c30371da3efa8ee2ee47f36843cf82f7f2fde6f86f02dd3f605179f"
+}
