@@ -121,3 +121,16 @@ def test_absorb_sign_bias_alias_is_deprecated():
     mt_inst = getCustomOp(new_model.graph.node[0])
     assert mt_inst.get_nodeattr("out_bias") == -8.0
     assert mt_inst.get_nodeattr("out_dtype") == "INT4"
+
+
+@pytest.mark.streamline
+@pytest.mark.parametrize("bias_shape", [(), (1,), (1, 1)])
+def test_absorb_float32_scalar_bias_shapes(bias_shape):
+    model = make_mt_add_model(num_ch=4, bias_value=-8.0)
+    model.set_initializer("bias", np.full(bias_shape, -8.0, dtype=np.float32))
+    model = model.transform(InferShapes())
+    inp = {"inp": np.array([[-3.0, -1.0, 1.0, 3.0]], dtype=np.float32)}
+    transformed = model.transform(AbsorbScalarBiasIntoMultiThreshold())
+    assert len(transformed.graph.node) == 1
+    assert getCustomOp(transformed.graph.node[0]).get_nodeattr("out_bias") == -8.0
+    assert ox.compare_execution(model, transformed, inp)
