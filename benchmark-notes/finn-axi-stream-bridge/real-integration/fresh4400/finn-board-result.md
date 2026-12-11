@@ -7,3 +7,5 @@ Against the 11-class labels, actual FINN board outputs were correct on 1,260/4,4
 The FPGA wrapper cycle count was 36,129 for every frame (nominal 1.44516 ms at configured 25 MHz), excluding CPU input/output and preprocessing. The CPU PMU median input / start-and-poll / output phases were 99,873 / 939,852 / 3,789 cycles, respectively. CPU 650 MHz / FPGA 25 MHz and the PMU were not independently calibrated, caches and MMU were disabled. The 554.725 s board-command wall time includes repeated FPGA programming, JTAG transfer, and fixed ten-second waits; it is neither inference latency nor agent development time.
 
 The direct HLS run began after FINN success; the direct RTL run is queued behind HLS. No 4,400-frame HLS or RTL completion is claimed until each run is verified.
+
+**Later update:** QONNX was subsequently run on all 4,400 fresh inputs and matched all 48,400 native-reference scores; see `qonnx-all4400-result.md`. The earlier statement that only 12 fresh inputs had been directly checked describes the state at the time of the board result.
