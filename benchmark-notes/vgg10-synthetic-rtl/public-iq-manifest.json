@@ -1,0 +1,28 @@
+{
+  "source": "https://huggingface.co/datasets/alirezaaminzadeh/radioml-2018-samples",
+  "revision": "555e3e1",
+  "license_as_listed": "mit",
+  "provenance": "dataset card does not establish original RadioML2018 lineage; exploratory IQ-like samples only",
+  "sha256": "f4e8812346a988ef59cb1aeb4f17853f191d67673b7e100615f4ff9a24158528",
+  "rows_total": 550,
+  "rows_1024_used": 150,
+  "rows_1020_excluded": 400,
+  "modulations_in_1024": [
+    "AM-DSB",
+    "AM-SSB",
+    "WBFM"
+  ],
+  "snrs": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "float_min": -7.93272066116333,
+  "float_max": 9.461282730102539
+}
