@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "finn-zynq25-system",
+  "stage": "blockdesign-retry",
+  "host": "user-A300AM4-TI5",
+  "cwd": "/home/user/ai-toolchain-benchmark-20261208/rf/zynq7_finn_axi_retry_20261211",
+  "argv": [
+    "bash",
+    "run_bd.sh"
+  ],
+  "scope": "one commanded stage; excludes preparation before wrapper starts",
+  "state": "completed",
+  "wrapper_pid": 7657,
+  "start_utc": "2026-12-11T00:51:34.122289+00:00",
+  "child_pid": 7658,
+  "child_start_utc": "2026-12-11T00:51:34.122848+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-11T00:51:52.814206+00:00",
+  "wall_seconds": 18.691878342,
+  "child_user_cpu_seconds": 16.011034,
+  "child_system_cpu_seconds": 1.284039
+}
