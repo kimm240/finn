@@ -27,9 +27,11 @@
 # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 import fcntl
+import filecmp
 import glob
 import numpy as np
 import os
+import shutil
 import warnings
 from abc import ABC, abstractmethod
 from qonnx.core.datatype import DataType
@@ -137,6 +139,17 @@ class HLSBackend(ABC):
 
         verilog_files = self.get_all_verilog_filenames(abspath=True)
         single_src_dir = make_build_dir("rtlsim_" + self.onnx_node.name + "_")
+        # HLS ROMs can load threshold data with relative $readmemh paths.
+        # Put sibling data files next to the XSim snapshot, without changing cwd.
+        source_dirs = sorted({os.path.dirname(os.path.abspath(f)) for f in verilog_files})
+        for source_dir in source_dirs:
+            for data_file in sorted(glob.glob(os.path.join(source_dir, "*.dat"))):
+                target = os.path.join(single_src_dir, os.path.basename(data_file))
+                if os.path.exists(target):
+                    if not filecmp.cmp(data_file, target, shallow=False):
+                        raise ValueError("Conflicting RTL initialization file: " + target)
+                else:
+                    shutil.copy2(data_file, target)
         trace_file = self.get_nodeattr("rtlsim_trace")
         debug = not (trace_file is None or trace_file == "")
         ret = finnxsi.compile_sim_obj(
