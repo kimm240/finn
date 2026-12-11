@@ -43,8 +43,11 @@ the raw-head graph. hls4ml parser fixes were tested separately. An earlier
 QONNX channels-last graph could not execute due to an incorrect fork rewrite;
 the fixed full raw-head QONNX graph matched 2,142,000 output values within
 rtol=atol=1e-4 on one real image, with maximum absolute error 1.62125e-5.
-hls4ml parsed 377 layer configurations; full HLS graph generation is queued.
-HLS correctness, FPGA synthesis, resources and latency are not yet shown.
+hls4ml parsed 377 layer configurations, built a 356-layer HLS graph and
+wrote HLS C++ source. The auto-inferred precision variant compiled on the
+host in 78.695 s; a separate maximum fixed<32,16> variant compiled in 15.062 s.
+These variants require numerical validation. HLS C-simulation correctness,
+FPGA synthesis, resources and latency are not yet shown.
 [Detailed verification](https://github.com/kimm240/hls4ml/blob/bench/yolo-verified-graph-pipeline/benchmark-notes/yolo-verified-graph-pipeline/forkfixed-summary-20261211.md).
 
 
