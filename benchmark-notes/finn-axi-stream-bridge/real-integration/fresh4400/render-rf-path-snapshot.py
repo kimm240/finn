@@ -28,7 +28,7 @@ lines.extend(['| hls4ml experimental | compiler-generated static-transpose C sim
  '',
  'Processes: hls4ml RF with original transpose HLS '+base+'; manually specialized static-transpose RF HLS '+patched+'; ScaleHLS RF HLS '+scale+'. The compiler-generated static version is queued separately. HLS C simulation is not RTL cosimulation or physical inference.',
  '',
- 'FINN and direct HLS have completed 4,400 physical inputs; their 48,400 output integers were directly compared equal. Full QONNX reference also matched the same 48,400 scores. Direct RTL is shown at its current run state, not assumed complete. FP32 model accuracy on this set is 1,304/4,400; matching integer board designs score 1,260/4,400.',
+ ('All three physical designs completed 4,400 inputs and their 48,400 scores were directly compared equal; full QONNX reference also matched.' if board['direct RTL'].get('state')=='completed' and board['direct RTL'].get('matched_outputs')==48400 and read('board_fresh4400_all_paths_20261211.json').get('all_48400_integer_outputs_identical') else 'FINN and direct HLS completed 4,400 physical inputs and were directly compared equal; direct RTL is pending. Full QONNX reference matched the same 48,400 scores.')+' FP32 accuracy is 1,304/4,400; matching integer boards score 1,260/4,400.',
  '',
  'Resource values are whole routed systems including AXI infrastructure and non-identical buffering. CPU/AXI time excludes JTAG/preprocessing/postprocessing; caches/MMU disabled; configured CPU 650MHz and FPGA 25MHz and PMU not independently calibrated. Vitis AI quantizer is host simulation and uses a different quantization; no DPU timing/resource claims. The 4,400 RadioML inputs are outside the original train/validation selection but from the same corpus.',
  '',
