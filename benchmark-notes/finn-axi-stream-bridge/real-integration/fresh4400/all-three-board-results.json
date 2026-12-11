@@ -1,0 +1,48 @@
+{
+  "state": "completed",
+  "scope": "4400 RadioML2016a frames outside original 100 rows per stratum, same corpus; actual board outputs for FINN, direct HLS and direct RTL",
+  "fp32_correct": 1304,
+  "all_48400_integer_outputs_identical": true,
+  "results": {
+    "FINN": {
+      "samples": 4400,
+      "correct": 1260,
+      "fp32_agree": 3686,
+      "phase_median_cpu_cycles": [
+        99873.0,
+        939852.0,
+        3789.0
+      ],
+      "end_to_end_cpu_cycle_median": 1043514.0,
+      "fpga_counter_median_cycles": 36129.0,
+      "board_command_wall_seconds": 554.6747885940003
+    },
+    "direct_HLS": {
+      "samples": 4400,
+      "correct": 1260,
+      "fp32_agree": 3686,
+      "phase_median_cpu_cycles": [
+        31683.0,
+        545151.0,
+        3783.0
+      ],
+      "end_to_end_cpu_cycle_median": 580617.0,
+      "fpga_counter_median_cycles": null,
+      "board_command_wall_seconds": 555.5243621499994
+    },
+    "direct_RTL": {
+      "samples": 4400,
+      "correct": 1260,
+      "fp32_agree": 3686,
+      "phase_median_cpu_cycles": [
+        99873.0,
+        5165580.0,
+        3789.0
+      ],
+      "end_to_end_cpu_cycle_median": 5269242.0,
+      "fpga_counter_median_cycles": 198658.0,
+      "board_command_wall_seconds": 548.9065522349993
+    }
+  },
+  "caveat": "different IP implementations and interfaces; CPU cache/MMU disabled; nominal clocks and PMU uncalibrated; board wall includes JTAG and fixed waits; no direct agent development measurement"
+}
