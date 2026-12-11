@@ -1,0 +1,9 @@
+{
+  "state": "completed",
+  "scope": "all 4400 fresh inputs, QONNX software vs native integer proxy; no new RTL simulation",
+  "samples_total": 4400,
+  "samples_checked": 4400,
+  "matched_outputs": 48400,
+  "mismatches": [],
+  "elapsed_seconds": 272.2556724160004
+}
