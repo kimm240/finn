@@ -114,6 +114,10 @@ class MVAU_hls(MVAU, HLSBackend):
         comp_luts = 0
         noact = self.get_nodeattr("noActivation")
         tmem_style = self.get_nodeattr("ram_style_thresholds")
+        # Match HLSBackend.threshold_memory_pragmas: auto uses LUTRAM for
+        # threshold memories of depth 2 through 64; depth 1 is unbound.
+        if tmem_style == "auto" and 1 < self.calc_tmem() <= 64:
+            tmem_style = "distributed"
         if (noact == 0) and (tmem_style == "distributed"):
             odt = self.get_output_datatype()
             B = odt.bitwidth()
