@@ -69,3 +69,19 @@ def test_overridable_initializer_is_not_constant():
     model.graph.input.append(helper.make_tensor_value_info("axes", TensorProto.INT64, [2]))
     model = model.transform(ConvertSpatialReduceMeanToGlobalAveragePool())
     assert model.graph.node[0].op_type == "ReduceMean"
+
+
+@pytest.mark.parametrize("dtype", [TensorProto.INT32, TensorProto.INT64, TensorProto.UINT32, TensorProto.UINT64, TensorProto.BFLOAT16, TensorProto.UNDEFINED])
+def test_unsupported_onnx_element_types_are_not_converted(dtype):
+    model = make_model([2, 3])
+    model.graph.input[0].type.tensor_type.elem_type = dtype
+    model = model.transform(ConvertSpatialReduceMeanToGlobalAveragePool())
+    assert model.graph.node[0].op_type == "ReduceMean"
+
+
+@pytest.mark.parametrize("dtype", [TensorProto.FLOAT16, TensorProto.FLOAT, TensorProto.DOUBLE])
+def test_supported_onnx_float_element_types_are_converted(dtype):
+    model = make_model([2, 3])
+    model.graph.input[0].type.tensor_type.elem_type = dtype
+    model = model.transform(ConvertSpatialReduceMeanToGlobalAveragePool())
+    assert model.graph.node[0].op_type == "GlobalAveragePool"
