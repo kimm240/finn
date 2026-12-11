@@ -7,3 +7,6 @@ A previously built bare-metal Cortex-A9 executable enables instruction cache, da
 The experiment still uses bare metal, noncacheable JTAG buffers, a 128-frame warm-up interval and a nominal uncalibrated 650 MHz/PMU; it is not an optimized Linux inference baseline. CPU direct memory copies differ from FPGA AXI copy/poll/read, and separate runs are affected by different data placement and cache warm-up. FPGA synthesis is not part of the CPU run.
 
 Scripts rely on the original remote workspace, board bitstream, XSDB, prebuilt ELF, prior data and outputs, none of which are bundled in this note. The source runner path is `rf/zynq7_rf_axi_rtl_20261210/cpu_cached`; the results path is `rf/arm_cpu_dcache_fresh4400_20261211`. Both queue and run state should be checked before drawing conclusions. No PR was sent.
+
+
+`queue_final_comparison.py` separately waits for the data-cache job to finish, verifies the exact input bytes and 48,400 scores against the previous CPU and all three FPGA runs, then records phase and total timing statistics. It remains waiting; the comparison has not run yet.
