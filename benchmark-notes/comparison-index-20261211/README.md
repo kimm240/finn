@@ -41,7 +41,10 @@ accuracy. The extracted ONNX raw heads matched original intermediate outputs
 bitwise on one real image (2,142,000 values); CPU decode/NMS is excluded from
 the raw-head graph. hls4ml parser fixes were tested separately. An earlier
 QONNX channels-last graph could not execute due to an incorrect fork rewrite;
-a fixed full conversion and numerical comparison are running, so full YOLO
-hls4ml correctness, FPGA synthesis, resources, and latency are not yet shown.
+the fixed full raw-head QONNX graph matched 2,142,000 output values within
+rtol=atol=1e-4 on one real image, with maximum absolute error 1.62125e-5.
+hls4ml parsed 377 layer configurations; full HLS graph generation is queued.
+HLS correctness, FPGA synthesis, resources and latency are not yet shown.
+[Detailed verification](https://github.com/kimm240/hls4ml/blob/bench/yolo-verified-graph-pipeline/benchmark-notes/yolo-verified-graph-pipeline/forkfixed-summary-20261211.md).
 
 
