@@ -51,9 +51,14 @@ completed, but all three heads failed comparison to FP32: maximum absolute
 errors 5.3844, 5.5053 and 8.5859. A wider max fixed<48,24> variant on the
 same image reduced maximum errors to 0.50888, 0.43022 and 0.52102, still
 failing rtol=atol=1e-3. A further max fixed<64,32> variant reduced maximum
-errors to 0.25796, 0.26724 and 0.28176, still failing that tolerance.
-A cap32 ZCU104 synthesis attempt waits for memory; FPGA synthesis results,
-resources and latency are not yet shown.
+errors to 0.25796, 0.26724 and 0.28176, still failing that tolerance. With
+sigmoid tables increased from 1,024 to 8,192 entries and precision widened,
+the same max fixed<64,32> test produced maximum errors 0.03399, 0.03291
+and 0.03893. On that one image, CPU decode/NMS produced one same-class
+matched detection in each result (box IoU 0.99974); no dataset accuracy is
+implied. A same-96-image comparison is running. A cap32 ZCU104 synthesis
+attempt waits for memory; FPGA synthesis results, resources and latency
+are not yet shown.
 [Detailed verification](https://github.com/kimm240/hls4ml/blob/bench/yolo-verified-graph-pipeline/benchmark-notes/yolo-verified-graph-pipeline/forkfixed-summary-20261211.md).
 
 
