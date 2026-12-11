@@ -1,0 +1,17 @@
+{
+  "scope": "same direct HLS RF model and Zynq7 target; HLS schedule estimate vs 5 input XSim C/RTL; board system time is separate boundary",
+  "estimated_cycles": 20962,
+  "cosim_min_cycles": 21425,
+  "cosim_avg_cycles": 21535,
+  "cosim_max_cycles": 21563,
+  "estimate_minus_cosim_average_cycles": -573,
+  "estimate_relative_to_cosim_average_percent": -2.6607847689807285,
+  "cosim_nominal_average_ms_at_25MHz": 0.8614,
+  "board_CPU_AXI_FPGA_CPU_median_ms": 0.8932569230769231,
+  "board_actual_kernel_cycles": null,
+  "cosim_inputs": 5,
+  "cosim_exact_integer_outputs": 55,
+  "board_inputs": 220,
+  "board_exact_integer_outputs": 2420,
+  "caveat": "Co-sim uses simulated AXI memory and its own transaction accounting. Board timing includes CPU and AXI transfer while HLS estimate and RTL co-sim are kernel transaction timings, and use different sample sets. Clock nominal, PMU not independently calibrated, caches/MMU disabled. Board has no accelerator cycle counter; do not present board system cycles as HLS kernel cycles."
+}
