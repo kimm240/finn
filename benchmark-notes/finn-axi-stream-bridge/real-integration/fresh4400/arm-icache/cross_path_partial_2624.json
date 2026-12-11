@@ -1,0 +1,54 @@
+{
+  "state": "partial",
+  "samples": 2624,
+  "scope": "same first 2624 inputs; separate ARM and FPGA physical runs",
+  "input_sha256": "400da98671ac1737438473c215bc4a04c0078cb36bb1d2f448359170b9286020",
+  "caveats": [
+    "ARM I-cache on, D-cache/MMU off; FPGA CPU AXI/poll/read versus ARM OCM copy/model/copy",
+    "ARM no-cache time model-only; 650 MHz PMU and clock not independently calibrated",
+    "separate runs, cache warmup and differing implementation interfaces; not controlled speedup"
+  ],
+  "results": {
+    "ARM_icache": {
+      "matched_scores": 28864,
+      "timing": {
+        "median_cycles": 11159626.0,
+        "p95_cycles": 11159626,
+        "median_nominal_ms_650mhz": 17.168655384615384
+      }
+    },
+    "ARM_no_cache": {
+      "matched_scores": 28864,
+      "timing": {
+        "median_cycles": 13445217.0,
+        "p95_cycles": 13449585,
+        "median_nominal_ms_650mhz": 20.68494923076923
+      }
+    },
+    "FINN": {
+      "matched_scores": 28864,
+      "timing": {
+        "median_cycles": 1043514.0,
+        "p95_cycles": 1043514,
+        "median_nominal_ms_650mhz": 1.605406153846154
+      }
+    },
+    "direct_HLS": {
+      "matched_scores": 28864,
+      "timing": {
+        "median_cycles": 580617.0,
+        "p95_cycles": 580617,
+        "median_nominal_ms_650mhz": 0.8932569230769231
+      }
+    },
+    "direct_RTL": {
+      "matched_scores": 28864,
+      "timing": {
+        "median_cycles": 5269242.0,
+        "p95_cycles": 5269242,
+        "median_nominal_ms_650mhz": 8.106526153846154
+      }
+    }
+  },
+  "generated_utc": "2026-12-11T07:59:07.007938+00:00"
+}
