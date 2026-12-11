@@ -46,8 +46,10 @@ rtol=atol=1e-4 on one real image, with maximum absolute error 1.62125e-5.
 hls4ml parsed 377 layer configurations, built a 356-layer HLS graph and
 wrote HLS C++ source. The auto-inferred precision variant compiled on the
 host in 78.695 s; a separate maximum fixed<32,16> variant compiled in 15.062 s.
-These variants require numerical validation. HLS C-simulation correctness,
-FPGA synthesis, resources and latency are not yet shown.
+With an experimental padded MaxPool fix, cap32 HLS C simulation on one image
+completed, but all three heads failed comparison to FP32: maximum absolute
+errors 5.3844, 5.5053 and 8.5859. FPGA synthesis, resources and latency
+are not yet shown.
 [Detailed verification](https://github.com/kimm240/hls4ml/blob/bench/yolo-verified-graph-pipeline/benchmark-notes/yolo-verified-graph-pipeline/forkfixed-summary-20261211.md).
 
 
