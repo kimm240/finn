@@ -63,6 +63,7 @@ from finn.transformation.streamline.reorder import (
     MoveScalarMulPastMatMul,
 )
 from finn.transformation.streamline.sign_to_thres import ConvertSignToThres
+from finn.transformation.streamline.spatial_mean import ConvertSpatialReduceMeanToGlobalAveragePool
 
 
 class Streamline(Transformation):
@@ -70,6 +71,7 @@ class Streamline(Transformation):
 
     def apply(self, model):
         streamline_transformations = [
+            ConvertSpatialReduceMeanToGlobalAveragePool(),
             ConvertSubToAdd(),
             ConvertDivToMul(),
             BatchNormToAffine(),
