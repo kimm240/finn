@@ -48,8 +48,10 @@ wrote HLS C++ source. The auto-inferred precision variant compiled on the
 host in 78.695 s; a separate maximum fixed<32,16> variant compiled in 15.062 s.
 With an experimental padded MaxPool fix, cap32 HLS C simulation on one image
 completed, but all three heads failed comparison to FP32: maximum absolute
-errors 5.3844, 5.5053 and 8.5859. FPGA synthesis, resources and latency
-are not yet shown.
+errors 5.3844, 5.5053 and 8.5859. A wider max fixed<48,24> variant on the
+same image reduced maximum errors to 0.50888, 0.43022 and 0.52102, still
+failing rtol=atol=1e-3. A cap32 ZCU104 synthesis attempt waits for memory;
+FPGA synthesis results, resources and latency are not yet shown.
 [Detailed verification](https://github.com/kimm240/hls4ml/blob/bench/yolo-verified-graph-pipeline/benchmark-notes/yolo-verified-graph-pipeline/forkfixed-summary-20261211.md).
 
 
