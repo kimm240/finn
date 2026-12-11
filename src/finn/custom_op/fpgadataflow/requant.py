@@ -59,6 +59,15 @@ class Requant(HWCustomOp):
         my_attrs.update(super().get_nodeattr_types())
         return my_attrs
 
+    def node_res_estimation(self, fpgapart):
+        """Warn when returning placeholder resource values for Requant."""
+        warnings.warn(
+            "Requant hardware resource usage is not modeled; zero estimates "
+            "do not imply zero LUT, DSP or memory usage.",
+            stacklevel=2,
+        )
+        return super().node_res_estimation(fpgapart)
+
     def adapt_for_loop_body(self, input_types):
         """Reject per-iteration scale/bias outside the RTL backend.
 
