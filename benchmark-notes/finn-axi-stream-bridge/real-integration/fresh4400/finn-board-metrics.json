@@ -1,0 +1,161 @@
+{
+  "state": "completed",
+  "scope": "physical FINN RF model, new 4400 RadioML2016a samples; different quantization than FP32 and Vitis AI; data in same corpus as training",
+  "samples": 4400,
+  "matched_integer_outputs_against_native_proxy": 48400,
+  "fp32_correct": 1304,
+  "board_correct": 1260,
+  "board_fp32_agree": 3686,
+  "wrapper_cycles_median": 36129.0,
+  "wrapper_cycles_min": 36129,
+  "wrapper_cycles_max": 36129,
+  "cpu_input_compute_output_cycles_medians": [
+    99873.0,
+    939852.0,
+    3789.0
+  ],
+  "clock_caveat": "configured 25MHz FPGA, 650MHz CPU; clocks and PMU not independently calibrated; cache and MMU disabled",
+  "board_run_wall_seconds": 554.6747885940003,
+  "per_snr": [
+    {
+      "snr_db": -20,
+      "n": 220,
+      "fp32_correct": 21,
+      "board_correct": 20,
+      "fp32_agree": 191
+    },
+    {
+      "snr_db": -18,
+      "n": 220,
+      "fp32_correct": 19,
+      "board_correct": 18,
+      "fp32_agree": 190
+    },
+    {
+      "snr_db": -16,
+      "n": 220,
+      "fp32_correct": 25,
+      "board_correct": 27,
+      "fp32_agree": 185
+    },
+    {
+      "snr_db": -14,
+      "n": 220,
+      "fp32_correct": 25,
+      "board_correct": 25,
+      "fp32_agree": 189
+    },
+    {
+      "snr_db": -12,
+      "n": 220,
+      "fp32_correct": 26,
+      "board_correct": 25,
+      "fp32_agree": 187
+    },
+    {
+      "snr_db": -10,
+      "n": 220,
+      "fp32_correct": 36,
+      "board_correct": 39,
+      "fp32_agree": 184
+    },
+    {
+      "snr_db": -8,
+      "n": 220,
+      "fp32_correct": 47,
+      "board_correct": 45,
+      "fp32_agree": 180
+    },
+    {
+      "snr_db": -6,
+      "n": 220,
+      "fp32_correct": 59,
+      "board_correct": 62,
+      "fp32_agree": 183
+    },
+    {
+      "snr_db": -4,
+      "n": 220,
+      "fp32_correct": 77,
+      "board_correct": 70,
+      "fp32_agree": 174
+    },
+    {
+      "snr_db": -2,
+      "n": 220,
+      "fp32_correct": 78,
+      "board_correct": 72,
+      "fp32_agree": 168
+    },
+    {
+      "snr_db": 0,
+      "n": 220,
+      "fp32_correct": 83,
+      "board_correct": 84,
+      "fp32_agree": 186
+    },
+    {
+      "snr_db": 2,
+      "n": 220,
+      "fp32_correct": 83,
+      "board_correct": 81,
+      "fp32_agree": 182
+    },
+    {
+      "snr_db": 4,
+      "n": 220,
+      "fp32_correct": 93,
+      "board_correct": 81,
+      "fp32_agree": 186
+    },
+    {
+      "snr_db": 6,
+      "n": 220,
+      "fp32_correct": 88,
+      "board_correct": 81,
+      "fp32_agree": 184
+    },
+    {
+      "snr_db": 8,
+      "n": 220,
+      "fp32_correct": 83,
+      "board_correct": 80,
+      "fp32_agree": 189
+    },
+    {
+      "snr_db": 10,
+      "n": 220,
+      "fp32_correct": 95,
+      "board_correct": 89,
+      "fp32_agree": 191
+    },
+    {
+      "snr_db": 12,
+      "n": 220,
+      "fp32_correct": 84,
+      "board_correct": 88,
+      "fp32_agree": 195
+    },
+    {
+      "snr_db": 14,
+      "n": 220,
+      "fp32_correct": 97,
+      "board_correct": 91,
+      "fp32_agree": 182
+    },
+    {
+      "snr_db": 16,
+      "n": 220,
+      "fp32_correct": 97,
+      "board_correct": 92,
+      "fp32_agree": 183
+    },
+    {
+      "snr_db": 18,
+      "n": 220,
+      "fp32_correct": 88,
+      "board_correct": 90,
+      "fp32_agree": 177
+    }
+  ]
+}
