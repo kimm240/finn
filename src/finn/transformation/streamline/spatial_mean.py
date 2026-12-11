@@ -1,7 +1,7 @@
 # Copyright (c) 2026, FINN contributors
 # SPDX-License-Identifier: BSD-3-Clause
 
-from onnx import helper
+from onnx import TensorProto, helper
 from qonnx.transformation.base import Transformation
 
 
@@ -16,6 +16,15 @@ class ConvertSpatialReduceMeanToGlobalAveragePool(Transformation):
         modified = False
         for node in list(model.graph.node):
             if node.op_type != "ReduceMean" or node.domain not in ("", "ai.onnx"):
+                continue
+            # ONNX ReduceMean supports integer and bfloat16 inputs, whereas
+            # GlobalAveragePool permits only float16, float and double.
+            info = model.get_tensor_valueinfo(node.input[0])
+            if info is None or not info.type.HasField("tensor_type"):
+                continue
+            if info.type.tensor_type.elem_type not in (
+                TensorProto.FLOAT16, TensorProto.FLOAT, TensorProto.DOUBLE
+            ):
                 continue
             shape = model.get_tensor_shape(node.input[0])
             if shape is None or len(shape) != 4:
