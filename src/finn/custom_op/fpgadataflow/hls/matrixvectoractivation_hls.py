@@ -118,11 +118,13 @@ class MVAU_hls(MVAU, HLSBackend):
         # threshold memories of depth 2 through 64; depth 1 is unbound.
         if tmem_style == "auto" and 1 < self.calc_tmem() <= 64:
             tmem_style = "distributed"
-        if (noact == 0) and (tmem_style == "distributed"):
+        if noact == 0:
             odt = self.get_output_datatype()
             B = odt.bitwidth()
-            thr_luts = (2**B - 1) * acc_bits * math.ceil(self.calc_tmem() / 64)
+            # Threshold comparisons are required regardless of memory style.
             comp_luts = (2**B - 1) * acc_bits
+            if tmem_style == "distributed":
+                thr_luts = (2**B - 1) * acc_bits * math.ceil(self.calc_tmem() / 64)
 
         return int(
             c0 + c1 * (P * (mult_luts + addertree_luts + acc_luts + thr_luts + comp_luts)) + c2
