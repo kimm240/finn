@@ -544,6 +544,15 @@ class ElementwiseBinaryOperation(HWCustomOp):
         uram_est_capacity = uram_est * 72 * 4096
         return used_bits / uram_est_capacity
 
+    def node_res_estimation(self, fpgapart):
+        """Estimate parameter memories; arithmetic resource usage is not modeled."""
+        warnings.warn(
+            "Elementwise resource estimates exclude arithmetic LUT and DSP usage; "
+            "reported values account for parameter memory only.",
+            stacklevel=2,
+        )
+        return super().node_res_estimation(fpgapart)
+
     def lut_estimation(self, fpgapart):
         ram_style = self.get_nodeattr("ram_style")
         if ram_style != "distributed":
