@@ -25,9 +25,9 @@ board outputs. It saves per-batch data and separate XSDB wall times.
 The scripts reference the existing remote experiment root
 `/home/user/ai-toolchain-benchmark-20261208/rf`, Vitis 2024.2,
 the FINN bitstream and PS initialization Tcl, the original saved 4,400
-board input/output binaries, and the previously generated
-`scalehls_integer8_full_probe_20261210/rf_integer8.cpp` and
-`weights.h`. Those model and board artifacts are not included in this
+board input/output binaries, and the previously generated local
+`scalehls_integer8_full_probe_20261210/weights.h`. The integer model source
+`rf_integer8.cpp` is included here. Those model and board artifacts are not included in this
 folder; this record is not a standalone reproduction package.
 
 From the matching experiment directory, compile:
@@ -36,7 +36,7 @@ From the matching experiment directory, compile:
 /tools/Xilinx/Vitis/2024.2/gnu/aarch32/lin/gcc-arm-none-eabi/bin/arm-none-eabi-g++ \
   -O2 -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -ffreestanding \
   -fno-exceptions -fno-rtti -nostdlib -T runner.ld start.S runner.cpp \
-  ../scalehls_integer8_full_probe_20261210/rf_integer8.cpp -lgcc -o runner.elf
+  -I../scalehls_integer8_full_probe_20261210 rf_integer8.cpp -lgcc -o runner.elf
 bash run_all.sh
 ```
 
