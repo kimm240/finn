@@ -133,7 +133,7 @@ class AbsorbScalarBiasIntoMultiThreshold(Transformation):
 
                     # Flatten effectively scalar bias tensors and extract to
                     # have "plain" scalar
-                    bias = bias.flatten()[0]
+                    bias = float(bias.flatten()[0])
                     # Shift the output bias of the thresholding operator
                     out_bias = threshold_op.get_nodeattr("out_bias") + bias
                     # Derive the new output range due to shifting the bias. The
