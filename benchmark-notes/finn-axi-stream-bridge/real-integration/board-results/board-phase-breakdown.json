@@ -1,0 +1,104 @@
+{
+  "scope": "same 220 bit-identical integer inputs, same Arty Z7-20 and model weights; physical board per-phase CPU PMU counts",
+  "caveats": [
+    "Nominal configured CPU 650MHz and FPGA 25MHz, clocks/PMU not independently calibrated.",
+    "Bare metal caches and MMU disabled; not representative of optimized Linux CPU baseline.",
+    "Input phase includes software packing where used and barriers; start_poll includes accelerator execution and polling; output phase includes register reads and barriers.",
+    "FINN/direct RTL use 256 32-bit AXI writes each carrying one input byte, HLS packs four input bytes into each of 64 writes; output counter reads differ.",
+    "JTAG, input quantization, preprocessing and postprocessing excluded. Stage median sums can differ from median of per-sample totals."
+  ],
+  "input_sha256": {
+    "batch_0_128": "c2b2a649401ef2e745594ffbbe6a9541ed5a56230beae37f1221d4d5afa4757a",
+    "batch_128_92": "a249bb44a60413ab0b1cdeced93a215ec039cc38d6a3e68268c2fbb08d973714"
+  },
+  "results": {
+    "FINN": {
+      "phases": {
+        "input_write": {
+          "median_cpu_cycles": 99873.0,
+          "median_nominal_ms_650MHz": 0.15365076923076923,
+          "min_cpu_cycles": 99873,
+          "max_cpu_cycles": 99886
+        },
+        "start_poll": {
+          "median_cpu_cycles": 939852.0,
+          "median_nominal_ms_650MHz": 1.4459261538461539,
+          "min_cpu_cycles": 939849,
+          "max_cpu_cycles": 939852
+        },
+        "output_read": {
+          "median_cpu_cycles": 3789.0,
+          "median_nominal_ms_650MHz": 0.005829230769230769,
+          "min_cpu_cycles": 3762,
+          "max_cpu_cycles": 3789
+        }
+      },
+      "sum_per_sample_median_cpu_cycles": 1043514.0,
+      "sum_per_sample_median_nominal_ms": 1.605406153846154,
+      "core_counter_fpga_cycles": {
+        "min": 36129,
+        "median": 36129.0,
+        "p95_nearest_rank": 36129,
+        "max": 36129
+      },
+      "input_axi_writes_per_sample": 256
+    },
+    "direct_HLS": {
+      "phases": {
+        "input_write": {
+          "median_cpu_cycles": 31683.0,
+          "median_nominal_ms_650MHz": 0.048743076923076924,
+          "min_cpu_cycles": 31683,
+          "max_cpu_cycles": 31698
+        },
+        "start_poll": {
+          "median_cpu_cycles": 545151.0,
+          "median_nominal_ms_650MHz": 0.8386938461538461,
+          "min_cpu_cycles": 545148,
+          "max_cpu_cycles": 545151
+        },
+        "output_read": {
+          "median_cpu_cycles": 3783.0,
+          "median_nominal_ms_650MHz": 0.00582,
+          "min_cpu_cycles": 3783,
+          "max_cpu_cycles": 3783
+        }
+      },
+      "sum_per_sample_median_cpu_cycles": 580617.0,
+      "sum_per_sample_median_nominal_ms": 0.8932569230769231,
+      "core_counter_fpga_cycles": null,
+      "input_axi_writes_per_sample": 64
+    },
+    "direct_RTL": {
+      "phases": {
+        "input_write": {
+          "median_cpu_cycles": 99876.0,
+          "median_nominal_ms_650MHz": 0.1536553846153846,
+          "min_cpu_cycles": 99874,
+          "max_cpu_cycles": 99877
+        },
+        "start_poll": {
+          "median_cpu_cycles": 5165577.0,
+          "median_nominal_ms_650MHz": 7.947041538461538,
+          "min_cpu_cycles": 5165577,
+          "max_cpu_cycles": 5165577
+        },
+        "output_read": {
+          "median_cpu_cycles": 3789.0,
+          "median_nominal_ms_650MHz": 0.005829230769230769,
+          "min_cpu_cycles": 3789,
+          "max_cpu_cycles": 3789
+        }
+      },
+      "sum_per_sample_median_cpu_cycles": 5269242.0,
+      "sum_per_sample_median_nominal_ms": 8.106526153846154,
+      "core_counter_fpga_cycles": {
+        "min": 198658,
+        "median": 198658.0,
+        "p95_nearest_rank": 198658,
+        "max": 198658
+      },
+      "input_axi_writes_per_sample": 256
+    }
+  }
+}
