@@ -1,0 +1,1476 @@
+{
+  "created_utc": "2026-12-14T02:58:44.027800+00:00",
+  "graph_sha256": "78a625dcf26b8d5be3d57d6e000a446df44ac399cacab467ef4539f0eec77f98",
+  "node_count": 505,
+  "operator_counts": {
+    "StreamingFIFO_rtl": 261,
+    "Thresholding_rtl": 17,
+    "StreamingDataWidthConverter_rtl": 44,
+    "FMPadding_rtl": 17,
+    "ConvolutionInputGenerator_rtl": 20,
+    "MVAU_hls": 33,
+    "Pool_hls": 1,
+    "DuplicateStreams_hls": 16,
+    "MVAU_rtl": 21,
+    "ElementwiseMul_hls": 37,
+    "ElementwiseAdd_hls": 37,
+    "GlobalAccPool_hls": 1
+  },
+  "fifo_depths": {
+    "2": 261
+  },
+  "forks": [
+    {
+      "fork": "DuplicateStreams_hls_0",
+      "outputs": [
+        "vH1QA7",
+        "tPpLsw"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_2",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 7,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 4,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_11",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_12",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_15",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_17",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_10",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_13",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_14",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_16",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_18",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_19",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_20",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_21",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_22",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_23",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_1",
+      "outputs": [
+        "NzaTVO",
+        "IhDTph"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_4",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_27",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_28",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_26",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_29",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_30",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_31",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_32",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_33",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_34",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_35",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_36",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_37",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_2",
+      "outputs": [
+        "1KmKVw",
+        "dlmik1"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_6",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_41",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_42",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_40",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_43",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_44",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_45",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_46",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_47",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_48",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_49",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_50",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_51",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_3",
+      "outputs": [
+        "VotMN9",
+        "SIaxOW"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_9",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 15,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 8,
+            "StreamingDataWidthConverter_rtl": 2,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 2,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_55",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_56",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_59",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_60",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_62",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_65",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_67",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_69",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_54",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_57",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_58",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_61",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_63",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_64",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_66",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_68",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_70",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_71",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_4",
+      "outputs": [
+        "qofqmR",
+        "PWwRBB"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_11",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_75",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_76",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_74",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_77",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_78",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_79",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_80",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_81",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_82",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_83",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_84",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_85",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_5",
+      "outputs": [
+        "5KUdE9",
+        "8QMUne"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_13",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_89",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_90",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_88",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_91",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_92",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_93",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_94",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_95",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_96",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_97",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_98",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_99",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_6",
+      "outputs": [
+        "NrR5fD",
+        "xy0JVO"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_15",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_103",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_104",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_102",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_105",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_106",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_107",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_108",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_109",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_110",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_111",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_112",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_113",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_7",
+      "outputs": [
+        "8iMUSx",
+        "2Zt6tY"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_18",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 15,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 8,
+            "StreamingDataWidthConverter_rtl": 2,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 2,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_117",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_118",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_121",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_122",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_124",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_127",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_129",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_131",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_116",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_119",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_120",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_123",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_125",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_126",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_128",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_130",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_132",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_133",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_8",
+      "outputs": [
+        "rtg1Na",
+        "XU3vSj"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_20",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_137",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_138",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_136",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_139",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_140",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_141",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_142",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_143",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_144",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_145",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_146",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_147",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_9",
+      "outputs": [
+        "kxzm65",
+        "eq0fky"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_22",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_151",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_152",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_150",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_153",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_154",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_155",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_156",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_157",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_158",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_159",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_160",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_161",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_10",
+      "outputs": [
+        "TuYuy3",
+        "9tsCsd"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_24",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_165",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_166",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_164",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_167",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_168",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_169",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_170",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_171",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_172",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_173",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_174",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_175",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_11",
+      "outputs": [
+        "FJ47gS",
+        "UELoyy"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_26",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_179",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_180",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_178",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_181",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_182",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_183",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_184",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_185",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_186",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_187",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_188",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_189",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_12",
+      "outputs": [
+        "YVFVzs",
+        "nEuXal"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_28",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_193",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_194",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_192",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_195",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_196",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_197",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_198",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_199",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_200",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_201",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_202",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_203",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_13",
+      "outputs": [
+        "ZD7s4c",
+        "HOYDVM"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_31",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 15,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 8,
+            "StreamingDataWidthConverter_rtl": 2,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 2,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_207",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_208",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_211",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_212",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_214",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_217",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_219",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_221",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 19,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 10,
+            "MVAU_hls": 2,
+            "StreamingDataWidthConverter_rtl": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_206",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_209",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_210",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_213",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_215",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_216",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_218",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_220",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_222",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_223",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_14",
+      "outputs": [
+        "HeX4Jx",
+        "MSOFTx"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_33",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_227",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_229",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 21,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 11,
+            "StreamingDataWidthConverter_rtl": 3,
+            "MVAU_hls": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_226",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_228",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_230",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_231",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_232",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_233",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_234",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_235",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_236",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_237",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_238",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fork": "DuplicateStreams_hls_15",
+      "outputs": [
+        "ok7Aau",
+        "XsvORz"
+      ],
+      "nearest_common_descendant": {
+        "name": "ElementwiseAdd_hls_35",
+        "op_type": "ElementwiseAdd_hls",
+        "input_count": 2,
+        "branch_0": {
+          "nodes": 3,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 2,
+            "ElementwiseMul_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_242",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_244",
+              "depth": 2
+            }
+          ]
+        },
+        "branch_1": {
+          "nodes": 21,
+          "operator_counts": {
+            "StreamingFIFO_rtl": 11,
+            "StreamingDataWidthConverter_rtl": 3,
+            "MVAU_hls": 2,
+            "FMPadding_rtl": 1,
+            "ConvolutionInputGenerator_rtl": 1,
+            "MVAU_rtl": 1,
+            "ElementwiseMul_hls": 1,
+            "ElementwiseAdd_hls": 1
+          },
+          "fifos": [
+            {
+              "name": "StreamingFIFO_rtl_241",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_243",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_245",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_246",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_247",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_248",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_249",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_250",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_251",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_252",
+              "depth": 2
+            },
+            {
+              "name": "StreamingFIFO_rtl_253",
+              "depth": 2
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Nearest common graph descendant by node count, not necessarily a validated hardware join or complete path analysis",
+    "Node depth alone cannot establish deadlock, FIFO sizing, cycle latency, or which path is stalled",
+    "Does not inspect FIFO occupancy or RTL handshake signals",
+    "No change to or restart of the running simulator"
+  ]
+}
